@@ -1,0 +1,538 @@
+{
+  "generated_at": "2026-12-27T12:58:39.033Z",
+  "node": "v26.15.0",
+  "settings": {
+    "k": 2,
+    "ttl": 5
+  },
+  "data": {
+    "statements": {
+      "basename": "statements_anchor_free_natural_fallback_test.jsonl",
+      "bytes": 175642,
+      "sha256": "c1f1fadff6e55a512662214a8dbf5be05935294b7faf59c2e391545c4153713d"
+    },
+    "key": {
+      "basename": "key_anchor_free_natural_fallback_test.jsonl",
+      "bytes": 147029,
+      "sha256": "62c6d00d18dd386a40502404b3f8e58b9e326b7d932d90ce7dd5a652ea50e9ae"
+    },
+    "facts": 468,
+    "versions": 995,
+    "queries": 4286
+  },
+  "policies": {
+    "b1": {
+      "n_queries": 4286,
+      "accuracy": 1,
+      "stale_rate": 0,
+      "refetch_count": 2365,
+      "refetch_rate": 0.5517965468968735,
+      "reactivated_count": 0,
+      "reactivated_rate": 0,
+      "avg_slots_per_fact": 1
+    },
+    "b2": {
+      "n_queries": 4286,
+      "accuracy": 0.4482034531031265,
+      "stale_rate": 0.5517965468968735,
+      "refetch_count": 0,
+      "refetch_rate": 0,
+      "reactivated_count": 0,
+      "reactivated_rate": 0,
+      "avg_slots_per_fact": 2.126068376068376
+    },
+    "b2_k": {
+      "n_queries": 4286,
+      "accuracy": 0.4482034531031265,
+      "stale_rate": 0.5517965468968735,
+      "refetch_count": 0,
+      "refetch_rate": 0,
+      "reactivated_count": 0,
+      "reactivated_rate": 0,
+      "avg_slots_per_fact": 2
+    },
+    "b2_date_aware": {
+      "n_queries": 4286,
+      "accuracy": 1,
+      "stale_rate": 0,
+      "refetch_count": 0,
+      "refetch_rate": 0,
+      "reactivated_count": 0,
+      "reactivated_rate": 0,
+      "avg_slots_per_fact": 2.126068376068376
+    },
+    "b3": {
+      "n_queries": 4286,
+      "accuracy": 1,
+      "stale_rate": 0,
+      "refetch_count": 2912,
+      "refetch_rate": 0.6794213719085395,
+      "reactivated_count": 0,
+      "reactivated_rate": 0,
+      "avg_slots_per_fact": 1.0192307692307692
+    },
+    "b4": {
+      "n_queries": 4286,
+      "accuracy": 1,
+      "stale_rate": 0,
+      "refetch_count": 178,
+      "refetch_rate": 0.041530564629024734,
+      "reactivated_count": 2187,
+      "reactivated_rate": 0.5102659822678488,
+      "avg_slots_per_fact": 2
+    }
+  },
+  "secondary": {
+    "ttl_grid": [
+      {
+        "ttl": 3,
+        "b1": {
+          "n_queries": 4286,
+          "accuracy": 1,
+          "stale_rate": 0,
+          "refetch_count": 2365,
+          "refetch_rate": 0.5517965468968735,
+          "reactivated_count": 0,
+          "reactivated_rate": 0,
+          "avg_slots_per_fact": 1
+        },
+        "b2": {
+          "n_queries": 4286,
+          "accuracy": 0.4482034531031265,
+          "stale_rate": 0.5517965468968735,
+          "refetch_count": 0,
+          "refetch_rate": 0,
+          "reactivated_count": 0,
+          "reactivated_rate": 0,
+          "avg_slots_per_fact": 2.126068376068376
+        },
+        "b2_k": {
+          "n_queries": 4286,
+          "accuracy": 0.4482034531031265,
+          "stale_rate": 0.5517965468968735,
+          "refetch_count": 0,
+          "refetch_rate": 0,
+          "reactivated_count": 0,
+          "reactivated_rate": 0,
+          "avg_slots_per_fact": 2
+        },
+        "b2_date_aware": {
+          "n_queries": 4286,
+          "accuracy": 1,
+          "stale_rate": 0,
+          "refetch_count": 0,
+          "refetch_rate": 0,
+          "reactivated_count": 0,
+          "reactivated_rate": 0,
+          "avg_slots_per_fact": 2.126068376068376
+        },
+        "b3": {
+          "n_queries": 4286,
+          "accuracy": 1,
+          "stale_rate": 0,
+          "refetch_count": 3451,
+          "refetch_rate": 0.8051796546896873,
+          "reactivated_count": 0,
+          "reactivated_rate": 0,
+          "avg_slots_per_fact": 0.7606837606837606
+        },
+        "b4": {
+          "n_queries": 4286,
+          "accuracy": 1,
+          "stale_rate": 0,
+          "refetch_count": 178,
+          "refetch_rate": 0.041530564629024734,
+          "reactivated_count": 2187,
+          "reactivated_rate": 0.5102659822678488,
+          "avg_slots_per_fact": 2
+        }
+      },
+      {
+        "ttl": 5,
+        "b1": {
+          "n_queries": 4286,
+          "accuracy": 1,
+          "stale_rate": 0,
+          "refetch_count": 2365,
+          "refetch_rate": 0.5517965468968735,
+          "reactivated_count": 0,
+          "reactivated_rate": 0,
+          "avg_slots_per_fact": 1
+        },
+        "b2": {
+          "n_queries": 4286,
+          "accuracy": 0.4482034531031265,
+          "stale_rate": 0.5517965468968735,
+          "refetch_count": 0,
+          "refetch_rate": 0,
+          "reactivated_count": 0,
+          "reactivated_rate": 0,
+          "avg_slots_per_fact": 2.126068376068376
+        },
+        "b2_k": {
+          "n_queries": 4286,
+          "accuracy": 0.4482034531031265,
+          "stale_rate": 0.5517965468968735,
+          "refetch_count": 0,
+          "refetch_rate": 0,
+          "reactivated_count": 0,
+          "reactivated_rate": 0,
+          "avg_slots_per_fact": 2
+        },
+        "b2_date_aware": {
+          "n_queries": 4286,
+          "accuracy": 1,
+          "stale_rate": 0,
+          "refetch_count": 0,
+          "refetch_rate": 0,
+          "reactivated_count": 0,
+          "reactivated_rate": 0,
+          "avg_slots_per_fact": 2.126068376068376
+        },
+        "b3": {
+          "n_queries": 4286,
+          "accuracy": 1,
+          "stale_rate": 0,
+          "refetch_count": 2912,
+          "refetch_rate": 0.6794213719085395,
+          "reactivated_count": 0,
+          "reactivated_rate": 0,
+          "avg_slots_per_fact": 1.0192307692307692
+        },
+        "b4": {
+          "n_queries": 4286,
+          "accuracy": 1,
+          "stale_rate": 0,
+          "refetch_count": 178,
+          "refetch_rate": 0.041530564629024734,
+          "reactivated_count": 2187,
+          "reactivated_rate": 0.5102659822678488,
+          "avg_slots_per_fact": 2
+        }
+      },
+      {
+        "ttl": 7,
+        "b1": {
+          "n_queries": 4286,
+          "accuracy": 1,
+          "stale_rate": 0,
+          "refetch_count": 2365,
+          "refetch_rate": 0.5517965468968735,
+          "reactivated_count": 0,
+          "reactivated_rate": 0,
+          "avg_slots_per_fact": 1
+        },
+        "b2": {
+          "n_queries": 4286,
+          "accuracy": 0.4482034531031265,
+          "stale_rate": 0.5517965468968735,
+          "refetch_count": 0,
+          "refetch_rate": 0,
+          "reactivated_count": 0,
+          "reactivated_rate": 0,
+          "avg_slots_per_fact": 2.126068376068376
+        },
+        "b2_k": {
+          "n_queries": 4286,
+          "accuracy": 0.4482034531031265,
+          "stale_rate": 0.5517965468968735,
+          "refetch_count": 0,
+          "refetch_rate": 0,
+          "reactivated_count": 0,
+          "reactivated_rate": 0,
+          "avg_slots_per_fact": 2
+        },
+        "b2_date_aware": {
+          "n_queries": 4286,
+          "accuracy": 1,
+          "stale_rate": 0,
+          "refetch_count": 0,
+          "refetch_rate": 0,
+          "reactivated_count": 0,
+          "reactivated_rate": 0,
+          "avg_slots_per_fact": 2.126068376068376
+        },
+        "b3": {
+          "n_queries": 4286,
+          "accuracy": 1,
+          "stale_rate": 0,
+          "refetch_count": 2210,
+          "refetch_rate": 0.515632291180588,
+          "reactivated_count": 0,
+          "reactivated_rate": 0,
+          "avg_slots_per_fact": 1.2713675213675213
+        },
+        "b4": {
+          "n_queries": 4286,
+          "accuracy": 1,
+          "stale_rate": 0,
+          "refetch_count": 178,
+          "refetch_rate": 0.041530564629024734,
+          "reactivated_count": 2187,
+          "reactivated_rate": 0.5102659822678488,
+          "avg_slots_per_fact": 2
+        }
+      },
+      {
+        "ttl": 10,
+        "b1": {
+          "n_queries": 4286,
+          "accuracy": 1,
+          "stale_rate": 0,
+          "refetch_count": 2365,
+          "refetch_rate": 0.5517965468968735,
+          "reactivated_count": 0,
+          "reactivated_rate": 0,
+          "avg_slots_per_fact": 1
+        },
+        "b2": {
+          "n_queries": 4286,
+          "accuracy": 0.4482034531031265,
+          "stale_rate": 0.5517965468968735,
+          "refetch_count": 0,
+          "refetch_rate": 0,
+          "reactivated_count": 0,
+          "reactivated_rate": 0,
+          "avg_slots_per_fact": 2.126068376068376
+        },
+        "b2_k": {
+          "n_queries": 4286,
+          "accuracy": 0.4482034531031265,
+          "stale_rate": 0.5517965468968735,
+          "refetch_count": 0,
+          "refetch_rate": 0,
+          "reactivated_count": 0,
+          "reactivated_rate": 0,
+          "avg_slots_per_fact": 2
+        },
+        "b2_date_aware": {
+          "n_queries": 4286,
+          "accuracy": 1,
+          "stale_rate": 0,
+          "refetch_count": 0,
+          "refetch_rate": 0,
+          "reactivated_count": 0,
+          "reactivated_rate": 0,
+          "avg_slots_per_fact": 2.126068376068376
+        },
+        "b3": {
+          "n_queries": 4286,
+          "accuracy": 1,
+          "stale_rate": 0,
+          "refetch_count": 178,
+          "refetch_rate": 0.041530564629024734,
+          "reactivated_count": 0,
+          "reactivated_rate": 0,
+          "avg_slots_per_fact": 2
+        },
+        "b4": {
+          "n_queries": 4286,
+          "accuracy": 1,
+          "stale_rate": 0,
+          "refetch_count": 178,
+          "refetch_rate": 0.041530564629024734,
+          "reactivated_count": 2187,
+          "reactivated_rate": 0.5102659822678488,
+          "avg_slots_per_fact": 2
+        }
+      }
+    ],
+    "k_grid": [
+      {
+        "k": 1,
+        "b1": {
+          "n_queries": 4286,
+          "accuracy": 1,
+          "stale_rate": 0,
+          "refetch_count": 2365,
+          "refetch_rate": 0.5517965468968735,
+          "reactivated_count": 0,
+          "reactivated_rate": 0,
+          "avg_slots_per_fact": 1
+        },
+        "b2": {
+          "n_queries": 4286,
+          "accuracy": 0.4482034531031265,
+          "stale_rate": 0.5517965468968735,
+          "refetch_count": 0,
+          "refetch_rate": 0,
+          "reactivated_count": 0,
+          "reactivated_rate": 0,
+          "avg_slots_per_fact": 2.126068376068376
+        },
+        "b2_k": {
+          "n_queries": 4286,
+          "accuracy": 0.4482034531031265,
+          "stale_rate": 0.5517965468968735,
+          "refetch_count": 0,
+          "refetch_rate": 0,
+          "reactivated_count": 0,
+          "reactivated_rate": 0,
+          "avg_slots_per_fact": 1
+        },
+        "b2_date_aware": {
+          "n_queries": 4286,
+          "accuracy": 1,
+          "stale_rate": 0,
+          "refetch_count": 0,
+          "refetch_rate": 0,
+          "reactivated_count": 0,
+          "reactivated_rate": 0,
+          "avg_slots_per_fact": 2.126068376068376
+        },
+        "b3": {
+          "n_queries": 4286,
+          "accuracy": 1,
+          "stale_rate": 0,
+          "refetch_count": 3160,
+          "refetch_rate": 0.7372841810545964,
+          "reactivated_count": 0,
+          "reactivated_rate": 0,
+          "avg_slots_per_fact": 0.7905982905982906
+        },
+        "b4": {
+          "n_queries": 4286,
+          "accuracy": 1,
+          "stale_rate": 0,
+          "refetch_count": 2365,
+          "refetch_rate": 0.5517965468968735,
+          "reactivated_count": 0,
+          "reactivated_rate": 0,
+          "avg_slots_per_fact": 1
+        }
+      },
+      {
+        "k": 2,
+        "b1": {
+          "n_queries": 4286,
+          "accuracy": 1,
+          "stale_rate": 0,
+          "refetch_count": 2365,
+          "refetch_rate": 0.5517965468968735,
+          "reactivated_count": 0,
+          "reactivated_rate": 0,
+          "avg_slots_per_fact": 1
+        },
+        "b2": {
+          "n_queries": 4286,
+          "accuracy": 0.4482034531031265,
+          "stale_rate": 0.5517965468968735,
+          "refetch_count": 0,
+          "refetch_rate": 0,
+          "reactivated_count": 0,
+          "reactivated_rate": 0,
+          "avg_slots_per_fact": 2.126068376068376
+        },
+        "b2_k": {
+          "n_queries": 4286,
+          "accuracy": 0.4482034531031265,
+          "stale_rate": 0.5517965468968735,
+          "refetch_count": 0,
+          "refetch_rate": 0,
+          "reactivated_count": 0,
+          "reactivated_rate": 0,
+          "avg_slots_per_fact": 2
+        },
+        "b2_date_aware": {
+          "n_queries": 4286,
+          "accuracy": 1,
+          "stale_rate": 0,
+          "refetch_count": 0,
+          "refetch_rate": 0,
+          "reactivated_count": 0,
+          "reactivated_rate": 0,
+          "avg_slots_per_fact": 2.126068376068376
+        },
+        "b3": {
+          "n_queries": 4286,
+          "accuracy": 1,
+          "stale_rate": 0,
+          "refetch_count": 2912,
+          "refetch_rate": 0.6794213719085395,
+          "reactivated_count": 0,
+          "reactivated_rate": 0,
+          "avg_slots_per_fact": 1.0192307692307692
+        },
+        "b4": {
+          "n_queries": 4286,
+          "accuracy": 1,
+          "stale_rate": 0,
+          "refetch_count": 178,
+          "refetch_rate": 0.041530564629024734,
+          "reactivated_count": 2187,
+          "reactivated_rate": 0.5102659822678488,
+          "avg_slots_per_fact": 2
+        }
+      },
+      {
+        "k": 3,
+        "b1": {
+          "n_queries": 4286,
+          "accuracy": 1,
+          "stale_rate": 0,
+          "refetch_count": 2365,
+          "refetch_rate": 0.5517965468968735,
+          "reactivated_count": 0,
+          "reactivated_rate": 0,
+          "avg_slots_per_fact": 1
+        },
+        "b2": {
+          "n_queries": 4286,
+          "accuracy": 0.4482034531031265,
+          "stale_rate": 0.5517965468968735,
+          "refetch_count": 0,
+          "refetch_rate": 0,
+          "reactivated_count": 0,
+          "reactivated_rate": 0,
+          "avg_slots_per_fact": 2.126068376068376
+        },
+        "b2_k": {
+          "n_queries": 4286,
+          "accuracy": 0.4482034531031265,
+          "stale_rate": 0.5517965468968735,
+          "refetch_count": 0,
+          "refetch_rate": 0,
+          "reactivated_count": 0,
+          "reactivated_rate": 0,
+          "avg_slots_per_fact": 2.0961538461538463
+        },
+        "b2_date_aware": {
+          "n_queries": 4286,
+          "accuracy": 1,
+          "stale_rate": 0,
+          "refetch_count": 0,
+          "refetch_rate": 0,
+          "reactivated_count": 0,
+          "reactivated_rate": 0,
+          "avg_slots_per_fact": 2.126068376068376
+        },
+        "b3": {
+          "n_queries": 4286,
+          "accuracy": 1,
+          "stale_rate": 0,
+          "refetch_count": 2897,
+          "refetch_rate": 0.6759216052263183,
+          "reactivated_count": 0,
+          "reactivated_rate": 0,
+          "avg_slots_per_fact": 1.0363247863247864
+        },
+        "b4": {
+          "n_queries": 4286,
+          "accuracy": 1,
+          "stale_rate": 0,
+          "refetch_count": 25,
+          "refetch_rate": 0.005832944470368642,
+          "reactivated_count": 2340,
+          "reactivated_rate": 0.5459636024265049,
+          "avg_slots_per_fact": 2.0961538461538463
+        }
+      }
+    ]
+  },
+  "decision": {
+    "h5a_cost": true,
+    "h5b_staleness": true,
+    "h5c_accuracy": true,
+    "h5_supported": true
+  }
+}

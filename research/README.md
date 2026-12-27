@@ -10,6 +10,7 @@
 4. [`pilot-yongshen-zh/`](pilot-yongshen-zh/README.md)：中文 T2Retrieval；原假设的主比较因语料标题全空而不可检验，附 A/B/C 描述性对照。
 5. [`ANALYSIS-CORRECTIONS.md`](ANALYSIS-CORRECTIONS.md)：预注册后发现的 bootstrap 实现修正与中文数据缺陷，二者分开记录。
 6. [`pilot-dongyao/`](pilot-dongyao/README.md)：把“动爻”转成知识图上的选择性传播；MQuAKE-CF-3k-v2 符号 KG 上 H4 得到支持（0 不一致、重算/查表约 0.1%）。这是符号维护结果，不是 LLM/Agent 性能。
+7. [`pilot-xunkong/`](pilot-xunkong/README.md)：把“旬空”转成 StaleBench/TempLAMA 年份作用域版本缓存；K=2 挂起策略准确率 100%、重取 4.15%，H5 支持。边界：oracle 同事实键、版本级评分；date-aware 全量保留可 0 重取，TTL=10 与挂起相同。
 
 ## 已做的选择及代价
 
@@ -21,5 +22,5 @@
 ## 还没有做的
 
 - 端到端问答/阅读器或 Agent 任务；全角色/工具调用成本；真实交互记忆；多语言以外的分布。
-- M2、M3、M5、M6 的实验。M3（旬空—挂起待重验）是下一轮成本最低、最贴近 Agent 主线的候选，见 `TRANSFER-MAP.md` 的预注册草稿；M4 只完成了符号 KG 版本。
+- M2、M5、M6 的实验。M3、M4 都只完成了符号层试点；真实工具结果缓存、静默过期、LLM/Agent 依赖图仍未做。
 - M4 的 LLM/Agent 版本：真实依赖图抽取、工具结果缓存、长时程记忆、按需重建与真实成本；当前只有符号图操作计数。

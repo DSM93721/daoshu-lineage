@@ -33,3 +33,13 @@
 - 口径注记：选择性成本分子包含初始 21,649 次重算/68,103 次查表，而 B1 计数不含初始构建，故报告口径偏保守；预注册开发披露中的 B1 25,782,000 查表是按初始 8,594 次/批×3,000 的外推，实际因路径被打断为 25,123,823，确认集判定不受影响。
 - 未验证边界：本实现只做新增/覆盖（upsert），不删除旧键，也不使用 `edit_triples_idx`；MQuAKE 的删除/替换语义与全图问答效果未验证。Q1–Q4 只证明预注册的符号 upsert 口径。
 - 最终工作树测试：`node --test tests/english.test.mjs tests/chinese.test.mjs tests/dongyao.test.mjs` → **16/16 pass**；`pilot-yongshen` 与 `pilot-yongshen-zh` 的 verify 仍为 24/24、32/32。
+
+## M3 旬空—挂起待重验复核（2026-12-27）
+
+- 复核者：独立 fresh 子代理 `verify-xunkong`，只收到 `pilot-xunkong/VERIFICATION-PACKET.md` 与原始证据，不继承主代理结论；只读检查，不修改文件。它独立核对数据哈希、468 facts/995 versions/4,286 queries、每个事实逐整数年查询、版本有效期连续性、B1–B4 指标、per-query 标志与 H5 门槛。
+- 结论：数据/哈希、有效期/查询生成、B1/B2/B2-K2/B3/B4 计数、H5a/b/c 与 decision.json 均 **VERIFIED**；per-query 4,286 行逐项 0 mismatch。未发现阻断性反例。
+- 复核指出的口径：H5b/H5c 在“miss 就重取 gold”设计下近乎恒真，实质信息主要在 H5a（B4 重取 4.1531% vs B1 55.1797%，margin 31.027pp）；B4 用 2.00 槽/事实，B1 用 1.00，成本下降不是免费的。
+- 版本级反例：3/468 facts 的 `current_ids` 含 2 个不同年份版本；B2 被判陈旧查询中至少 8 条与最新版本同 `gold_value`。按同值改判后 B2 陈旧率为 2,357/4,286 = 54.99%，H5b 仍通过（高出门槛约 34.99pp）。
+- 事后更强基线：B2-date-aware（保留全部、按年份过滤）acc=1/stale=0/refetch=0/slots=2.126068；B4 acc=1/stale=0/refetch=178(4.1531%)/slots=2.000000。故“挂起优于永久保留”只在 K 受限或 B2“总用最新”口径下成立。
+- 其他边界：`final_year` 同时是观察时点和最后有效期终点；全部查询是一次性离线评估，“重新启用”不是在线状态转移；上游 StaleBench 提交与网络来源未由复核者独立联网核对（本地元数据仅佐证行数/CC0）。
+- 最终工作树测试：`node --test tests/english.test.mjs tests/chinese.test.mjs tests/dongyao.test.mjs tests/xunkong.test.mjs` → **19/19 pass**；两个旧 verify 仍为 24/24、32/32。
