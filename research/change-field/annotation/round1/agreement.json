@@ -1,0 +1,327 @@
+{
+  "generatedAt": "2026-12-27T14:51:47.883Z",
+  "n": 60,
+  "gate": {
+    "kappa_min": 0.8,
+    "observed_agreement_min": 0.85,
+    "passed": true
+  },
+  "primary_role": {
+    "n": 60,
+    "agree": 60,
+    "p_o": 1,
+    "p_e": 0.215,
+    "kappa": 1,
+    "classCounts": {
+      "focal": {
+        "A": 12,
+        "B": 12
+      },
+      "state": {
+        "A": 18,
+        "B": 18
+      },
+      "time": {
+        "A": 4,
+        "B": 4
+      },
+      "unobserved": {
+        "A": 1,
+        "B": 1
+      },
+      "relation": {
+        "A": 12,
+        "B": 12
+      },
+      "operator": {
+        "A": 12,
+        "B": 12
+      },
+      "trigger": {
+        "A": 1,
+        "B": 1
+      }
+    },
+    "confusion": {
+      "focal|||focal": 12,
+      "state|||state": 18,
+      "time|||time": 4,
+      "unobserved|||unobserved": 1,
+      "relation|||relation": 12,
+      "operator|||operator": 12,
+      "trigger|||trigger": 1
+    }
+  },
+  "condition_linked": {
+    "n": 60,
+    "agree": 58,
+    "p_o": 0.966667,
+    "p_e": 0.608333,
+    "kappa": 0.914894,
+    "classCounts": {
+      "yes": {
+        "A": 45,
+        "B": 43
+      },
+      "no": {
+        "A": 15,
+        "B": 17
+      }
+    },
+    "confusion": {
+      "yes|||yes": 43,
+      "no|||no": 15,
+      "yes|||no": 2
+    }
+  },
+  "secondary_roles": {
+    "exact_set_agreement": 0.9,
+    "per_role": {
+      "focal": {
+        "A_positive": 0,
+        "B_positive": 0,
+        "agree": 60,
+        "p_o": null,
+        "kappa": null,
+        "note": "not estimable: no positive cases (0/0)"
+      },
+      "relation": {
+        "A_positive": 0,
+        "B_positive": 0,
+        "agree": 60,
+        "p_o": null,
+        "kappa": null,
+        "note": "not estimable: no positive cases (0/0)"
+      },
+      "operator": {
+        "A_positive": 0,
+        "B_positive": 0,
+        "agree": 60,
+        "p_o": null,
+        "kappa": null,
+        "note": "not estimable: no positive cases (0/0)"
+      },
+      "trigger": {
+        "A_positive": 0,
+        "B_positive": 0,
+        "agree": 60,
+        "p_o": null,
+        "kappa": null,
+        "note": "not estimable: no positive cases (0/0)"
+      },
+      "time": {
+        "A_positive": 0,
+        "B_positive": 0,
+        "agree": 60,
+        "p_o": null,
+        "kappa": null,
+        "note": "not estimable: no positive cases (0/0)"
+      },
+      "state": {
+        "A_positive": 0,
+        "B_positive": 0,
+        "agree": 60,
+        "p_o": null,
+        "kappa": null,
+        "note": "not estimable: no positive cases (0/0)"
+      },
+      "outcome": {
+        "A_positive": 0,
+        "B_positive": 0,
+        "agree": 60,
+        "p_o": null,
+        "kappa": null,
+        "note": "not estimable: no positive cases (0/0)"
+      },
+      "candidate": {
+        "A_positive": 0,
+        "B_positive": 0,
+        "agree": 60,
+        "p_o": null,
+        "kappa": null,
+        "note": "not estimable: no positive cases (0/0)"
+      },
+      "unobserved": {
+        "A_positive": 0,
+        "B_positive": 0,
+        "agree": 60,
+        "p_o": null,
+        "kappa": null,
+        "note": "not estimable: no positive cases (0/0)"
+      },
+      "field": {
+        "A_positive": 14,
+        "B_positive": 18,
+        "agree": 54,
+        "p_o": 0.9,
+        "kappa": 0.745763
+      }
+    }
+  },
+  "disagreements": [
+    {
+      "id": "occ-002",
+      "diff": [
+        "secondary_roles"
+      ],
+      "term": "空",
+      "file": "research/sources/texts/zengshan-26-xunkong.md",
+      "line": 9,
+      "A": {
+        "primary_role": "state",
+        "secondary_roles": [],
+        "condition_linked": "no",
+        "note": "諸書列多種空名，無條件詞"
+      },
+      "B": {
+        "primary_role": "state",
+        "secondary_roles": [
+          "field"
+        ],
+        "condition_linked": "no",
+        "note": "有散而空，屬空類列舉"
+      }
+    },
+    {
+      "id": "occ-022",
+      "diff": [
+        "secondary_roles"
+      ],
+      "term": "空",
+      "file": "research/sources/texts/zengshan-10-wangshuai.md",
+      "line": 4,
+      "A": {
+        "primary_role": "state",
+        "secondary_roles": [],
+        "condition_linked": "no",
+        "note": "占以臨空化空為無用"
+      },
+      "B": {
+        "primary_role": "state",
+        "secondary_roles": [
+          "field"
+        ],
+        "condition_linked": "no",
+        "note": "占以臨空化空爲無用，非也"
+      }
+    },
+    {
+      "id": "occ-025",
+      "diff": [
+        "secondary_roles"
+      ],
+      "term": "出空",
+      "file": "research/sources/texts/zengshan-10-wangshuai.md",
+      "line": 14,
+      "A": {
+        "primary_role": "trigger",
+        "secondary_roles": [
+          "field"
+        ],
+        "condition_linked": "yes",
+        "note": "待甲寅日出空相見"
+      },
+      "B": {
+        "primary_role": "trigger",
+        "secondary_roles": [],
+        "condition_linked": "yes",
+        "note": "待甲寅日出空而相見，日期限定"
+      }
+    },
+    {
+      "id": "occ-027",
+      "diff": [
+        "secondary_roles"
+      ],
+      "term": "空",
+      "file": "research/sources/texts/zengshan-26-xunkong.md",
+      "line": 31,
+      "A": {
+        "primary_role": "state",
+        "secondary_roles": [],
+        "condition_linked": "yes",
+        "note": "伏而又空、空而被克"
+      },
+      "B": {
+        "primary_role": "state",
+        "secondary_roles": [
+          "field"
+        ],
+        "condition_linked": "yes",
+        "note": "伏而又空、空而被克，故斷無財"
+      }
+    },
+    {
+      "id": "occ-035",
+      "diff": [
+        "condition_linked",
+        "secondary_roles"
+      ],
+      "term": "空",
+      "file": "research/sources/texts/zengshan-26-xunkong.md",
+      "line": 10,
+      "A": {
+        "primary_role": "state",
+        "secondary_roles": [],
+        "condition_linked": "yes",
+        "note": "旺、動、生扶皆不為空"
+      },
+      "B": {
+        "primary_role": "state",
+        "secondary_roles": [
+          "field"
+        ],
+        "condition_linked": "no",
+        "note": "動不爲空，直斷無条件词"
+      }
+    },
+    {
+      "id": "occ-039",
+      "diff": [
+        "secondary_roles"
+      ],
+      "term": "空",
+      "file": "research/sources/texts/zengshan-26-xunkong.md",
+      "line": 3,
+      "A": {
+        "primary_role": "state",
+        "secondary_roles": [],
+        "condition_linked": "yes",
+        "note": "甲子旬中，戌亥為空"
+      },
+      "B": {
+        "primary_role": "state",
+        "secondary_roles": [
+          "field"
+        ],
+        "condition_linked": "yes",
+        "note": "甲子旬中戌亥空，旬限定时"
+      }
+    },
+    {
+      "id": "occ-046",
+      "diff": [
+        "condition_linked"
+      ],
+      "term": "旺",
+      "file": "research/sources/texts/zengshan-26-xunkong.md",
+      "line": 10,
+      "A": {
+        "primary_role": "state",
+        "secondary_roles": [
+          "field"
+        ],
+        "condition_linked": "yes",
+        "note": "旺不為空，生扶亦不空"
+      },
+      "B": {
+        "primary_role": "state",
+        "secondary_roles": [
+          "field"
+        ],
+        "condition_linked": "no",
+        "note": "旺不爲空，直斷無条件"
+      }
+    }
+  ]
+}

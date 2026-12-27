@@ -1,0 +1,201 @@
+{
+  "id": "replay-zengshan-10-14-caiqiu-v0",
+  "question": "酉月辛亥日占求財，得兌爲澤變雷水解：卯木妻財空而月破又被金克，初爻巳火官生世但亥日沖散又化旬空，何以爲吉、何時得財？",
+  "time_index": "占問時點（酉月辛亥日，甲辰旬，寅卯空）→ 甲寅日出空（原文應期）",
+  "states": [
+    {
+      "id": "s_shi_wuwei",
+      "label": "世爻：父母未土（六爻，靜）",
+      "source": "research/sources/texts/zengshan-10-wangshuai.md:7",
+      "description": "卦圖六爻爲‘父母未土⚋世’；本例以‘官來生世’作結，世爻是受生之位。"
+    },
+    {
+      "id": "s_cai_mao",
+      "label": "本卦妻財卯木（二爻，靜）",
+      "source": "research/sources/texts/zengshan-10-wangshuai.md:11",
+      "description": "卦圖二爻‘妻財卯木⚊’；原文line 14稱其‘空而月破，又被金克’。"
+    },
+    {
+      "id": "s_guan_si",
+      "label": "本卦官鬼巳火（初爻，動）",
+      "source": "research/sources/texts/zengshan-10-wangshuai.md:12",
+      "description": "卦圖初爻‘官鬼巳火○’；問者稱其‘生世’、‘亥日沖散又化旬空’；野鶴稱‘巳火化空’。"
+    },
+    {
+      "id": "s_cai_yin",
+      "label": "變出妻財寅木（初爻巳火所化）",
+      "source": "research/sources/texts/zengshan-10-wangshuai.md:12",
+      "description": "卦圖初爻變出‘妻財寅木⚋’；占時旬空（寅卯空），故稱化空；甲寅日出空而相見。"
+    },
+    {
+      "id": "s_xiong_you",
+      "label": "本卦兄弟酉金（五爻，動）",
+      "source": "research/sources/texts/zengshan-10-wangshuai.md:8",
+      "description": "卦圖五爻‘兄弟酉金○’；原文line 14稱卯木‘又被金克’。"
+    },
+    {
+      "id": "s_xiong_shen",
+      "label": "變出兄弟申金（五爻酉金所化）",
+      "source": "research/sources/texts/zengshan-10-wangshuai.md:8",
+      "description": "卦圖五爻變出‘兄弟申金⚋’；本例文字未用此化斷事，只作狀態記錄。"
+    },
+    {
+      "id": "s_yuan_hai",
+      "label": "子孫亥水（四爻，靜）",
+      "source": "research/sources/texts/zengshan-10-wangshuai.md:9",
+      "description": "卦圖四爻‘子孫亥水⚊’；占日辛亥，亥水臨日；本例原文未直接用以斷。"
+    }
+  ],
+  "fields": [
+    {
+      "id": "f_yue_you",
+      "scope": "月建",
+      "condition": "酉月（占問月）",
+      "source": "research/sources/texts/zengshan-10-wangshuai.md:5"
+    },
+    {
+      "id": "f_mao_po",
+      "scope": "卯木",
+      "condition": "月破（原文：‘卯木妻財爻空而月破’）",
+      "source": "research/sources/texts/zengshan-10-wangshuai.md:14"
+    },
+    {
+      "id": "f_ri_hai",
+      "scope": "日辰",
+      "condition": "辛亥日；問者稱‘亥日沖散’巳火，野鶴回答‘予從來不言散’（不以沖散成立）",
+      "source": "research/sources/texts/zengshan-10-wangshuai.md:14"
+    },
+    {
+      "id": "f_xun_kong",
+      "scope": "旬空",
+      "condition": "甲辰旬中寅卯空（辛亥日屬甲辰旬）；卯木本卦財空，變出寅木亦化空",
+      "source": "research/sources/texts/zengshan-26-xunkong.md:7"
+    },
+    {
+      "id": "f_yin_ke",
+      "scope": "兄弟酉金",
+      "condition": "金克木（原文：‘又被金克’）",
+      "source": "research/sources/texts/zengshan-10-wangshuai.md:14"
+    }
+  ],
+  "transitions": [
+    {
+      "id": "t_si_hua_yin",
+      "from": "s_guan_si",
+      "to": "s_cai_yin",
+      "operator": "動而化空：官鬼巳火（初爻動）化出妻財寅木；寅木旬空，故‘巳火化空’；寅木生巳火，即‘寅木之財以生官’",
+      "source": "research/sources/texts/zengshan-10-wangshuai.md:14"
+    },
+    {
+      "id": "t_you_ke_mao",
+      "from": "s_xiong_you",
+      "to": "s_cai_mao",
+      "operator": "動而克：兄弟酉金（五爻動）克妻財卯木；卯木同時空、月破",
+      "source": "research/sources/texts/zengshan-10-wangshuai.md:14"
+    },
+    {
+      "id": "t_you_hua_shen",
+      "from": "s_xiong_you",
+      "to": "s_xiong_shen",
+      "operator": "動化：兄弟酉金化出兄弟申金；原文本例未用此化斷事",
+      "source": "research/sources/texts/zengshan-10-wangshuai.md:8"
+    }
+  ],
+  "triggers": [
+    {
+      "id": "tr_yin_chu_kong",
+      "state": "s_cai_yin",
+      "condition": "甲寅日：變出妻財寅木出空/值日 → 寅木財可用，生巳火官，官生世；原文‘待甲寅日出空而相見’",
+      "source": "research/sources/texts/zengshan-10-wangshuai.md:14"
+    }
+  ],
+  "observations": [
+    {
+      "id": "o_ask",
+      "label": "占問時（目下）：不見財——巳火化空、寅木空，卯木空而月破又被金克",
+      "time": "酉月辛亥日",
+      "source": "research/sources/texts/zengshan-10-wangshuai.md:14"
+    },
+    {
+      "id": "o_questioner",
+      "label": "問者表面反例：卯木財空破被金克；巳火官生世但亥日沖散又化旬空，何以爲吉",
+      "time": "占問時",
+      "source": "research/sources/texts/zengshan-10-wangshuai.md:14"
+    },
+    {
+      "id": "o_yin",
+      "label": "甲寅日：出空而相見，得財；原文‘果於寅日早見木日得財’",
+      "time": "甲寅日",
+      "source": "research/sources/texts/zengshan-10-wangshuai.md:14"
+    }
+  ],
+  "evidence": [
+    {
+      "file": "research/sources/texts/zengshan-10-wangshuai.md",
+      "line_start": 5,
+      "line_end": 5,
+      "quote": "例：酉月辛亥日占求財得兌爲澤卦變雷水解卦"
+    },
+    {
+      "file": "research/sources/texts/zengshan-10-wangshuai.md",
+      "line_start": 7,
+      "line_end": 7,
+      "quote": "父母未土⚋世"
+    },
+    {
+      "file": "research/sources/texts/zengshan-10-wangshuai.md",
+      "line_start": 8,
+      "line_end": 8,
+      "quote": "兄弟酉金○　　兄弟申金⚋"
+    },
+    {
+      "file": "research/sources/texts/zengshan-10-wangshuai.md",
+      "line_start": 9,
+      "line_end": 9,
+      "quote": "子孫亥水⚊　　官鬼午火⚊"
+    },
+    {
+      "file": "research/sources/texts/zengshan-10-wangshuai.md",
+      "line_start": 11,
+      "line_end": 11,
+      "quote": "妻財卯木⚊　　父母辰土⚊"
+    },
+    {
+      "file": "research/sources/texts/zengshan-10-wangshuai.md",
+      "line_start": 12,
+      "line_end": 12,
+      "quote": "官鬼巳火○　　妻財寅木⚋"
+    },
+    {
+      "file": "research/sources/texts/zengshan-10-wangshuai.md",
+      "line_start": 14,
+      "line_end": 14,
+      "quote": "卯木妻財爻空而月破，又被金克……予從來不言散，正因巳火化空，所以目下不見，待甲寅日出空而相見……寅木之財以生官，官來生世，果於寅日早見木日得財"
+    },
+    {
+      "file": "research/sources/texts/zengshan-07-dongbian.md",
+      "line_start": 33,
+      "line_end": 33,
+      "quote": "變出之爻安六親者仍照正卦而推"
+    },
+    {
+      "file": "research/sources/texts/zengshan-26-xunkong.md",
+      "line_start": 7,
+      "line_end": 7,
+      "quote": "甲辰旬中寅卯空"
+    }
+  ],
+  "alternatives": [
+    "M0靜態讀法：卯木妻財空＋月破＋被金克→財無用（預測不得財）；與原文‘果於寅日……得財’相反，故本例是M0的直接反例。",
+    "問者讀法：亥日沖散巳火、巳火又化旬空→吉象被散；野鶴明確說‘予從來不言散’，以‘神兆機於動’與出空應期取代。",
+    "純卦象/詞典讀法：只按‘兌爲澤變雷水解’查吉凶，不含甲寅日出空，無法得到原文應期。",
+    "概率/風險讀法（H-CF-strong類比）：把旺/空/動當概率權重或波函數；原文無任何數值權重或概率陳述，本例只用定性狀態與日期，故不採用。",
+    "推導標注：辛亥日屬甲辰旬、甲寅日寅木值日、酉金克木為干支/五行標準推導；原文只寫‘旬空’‘待甲寅日出空’‘又被金克’，未逐字寫出旬名與克神。"
+  ],
+  "falsifiers": [
+    "若在占問時點（酉月辛亥日）用固定屬性表（不允許出空/值日觸發）就能同時復現‘目下不見’與‘甲寅日得財’，則本例不需要時間索引/觸發，H-CF-weak在此例無增量。",
+    "若甲寅日得財可由與出空無關的規則（如卦名或占驗集）唯一推出，則‘出空觸發’解釋被削弱。",
+    "若寅木不是正卦六親的妻財，或變出之爻六親不照正卦推，則本模型的財爻鏈條不成立（zengshan-07:33‘變出之爻安六親者仍照正卦而推’是明示約束）。",
+    "若‘甲寅日出空’有異文或校勘為非甲寅日/非出空，則應期節點失效；本資料未見異文，待版本核。"
+  ]
+}

@@ -2,6 +2,8 @@
 
 本仓库当前主线是 **变化场假说（H-CF）**：把中国术数原典中的用神、旺衰、动变、旬空、出空、应期等词，重读为**时间索引的可能性场、迁移算子与触发条件**，而不是固定对象标签或静态快照。它是**未证实的诠释假说**，不是预测有效性声明，也不声称古代已有现代概率论。
 
+> **2026-12-27 23:04 方向修正**：当前目标不是词概率/标注一致性/性能，而是让使用 GuanBian 的 AI 学会**二阶变化思维**（势 → 势之变 → 变之变：转向/加速/衰减/失效/再激活/换候选/再观测）。见 [`research/change-field/DYNAMICS-CHARTER.md`](research/change-field/DYNAMICS-CHARTER.md)、[`SECOND-ORDER-OPERATORS.md`](research/change-field/SECOND-ORDER-OPERATORS.md) 与 [`tools/guanbian/PRESET.md`](tools/guanbian/PRESET.md) v1。
+
 旧线（M1–M4）是把原典操作转成可在公开基准上复现的检索/缓存/图维护机制；结果保留为历史，但已暂停作为当前研究目标。原文、预注册、代码、结果、失败与独立复核仍全部留痕。本仓库**不是**术数预测产品，也不把占断吉凶当现代科学事实。
 
 ## 当前主线（2026-12-27 转向，未检验）
@@ -10,9 +12,14 @@
 - [`research/change-field/HYPOTHESIS.md`](research/change-field/HYPOTHESIS.md)：为什么旧线的静态快照压扁了对象；H-CF 的强弱版本、可检验后果与否证条件。
 - [`research/change-field/READING-NOTES-REVISIT.md`](research/change-field/READING-NOTES-REVISIT.md)：沿“场/算子/触发/时间”重读原典，逐条带行号。
 - [`research/change-field/LEXICON.md`](research/change-field/LEXICON.md) 与 [`lexicon-v0.jsonl`](research/change-field/lexicon-v0.jsonl)：13 条带原文行号的术语初稿；`tools/guanbian/scripts/validate.mjs` 校验。
-- [`tools/guanbian/`](tools/guanbian/README.md)：与 SOPLoop 分开的独立工具 **观变（GuanBian）**；当前只有提示词、schema 与校验器，未安装、无效果声明。
+- [`research/change-field/PREREGISTRATION-ANNOTATION-v0.md`](research/change-field/PREREGISTRATION-ANNOTATION-v0.md)、[`AGREEMENT-ROUND1.md`](research/change-field/AGREEMENT-ROUND1.md)：3 章 60 个关键词用法的双标注预注册与第一轮结果（两名 fresh 子代理，主角色 60/60、κ=1.000；同源模型、非人类；`field` 次角色 κ=0.746 不稳定）。
+- [`research/change-field/CONTRADICTION-LIST-KONG-WANG-DONG.md`](research/change-field/CONTRADICTION-LIST-KONG-WANG-DONG.md)：空/旺/动 13 项表面矛盾与条件化解（9 项最低需时间索引状态模型 M2）。
+- [`research/change-field/replays/zengshan-10-14-caiqiu.field-model.json`](research/change-field/replays/zengshan-10-14-caiqiu.field-model.json)：求财例的一阶节点—场—迁移—触发重放（语义校验通过，仍非预测验证）。
+- [`research/change-field/replays/zengshan-10-14-caiqiu-SECOND-ORDER.md`](research/change-field/replays/zengshan-10-14-caiqiu-SECOND-ORDER.md)：求财例的二阶轨迹重放（势的暂挂/出空再激活、候选换位）。
+- [`research/change-field/DYNAMICS-CHARTER.md`](research/change-field/DYNAMICS-CHARTER.md) 与 [`SECOND-ORDER-OPERATORS.md`](research/change-field/SECOND-ORDER-OPERATORS.md)：二阶变化主线与 11 条带原文行号的算子。
+- [`tools/guanbian/`](tools/guanbian/README.md)：与 SOPLoop 分开的独立工具 **观变（GuanBian）**；当前有提示词、schema、标注/抽样/一致性脚本与场模型语义校验器，未安装、无效果声明。
 
-**现在没有支持 H-CF 的经验证据，也没有 AI/Agent 性能提升声明。** 这页提出的是研究课题和可失败的研究路线，不是结论。
+**现在没有支持 H-CF 的经验证据，也没有 AI/Agent 性能提升声明。** 第一轮只得到码本可重复性与文本结构分析；`field` 次角色并不稳定，“概率场/迁移”仍只是工作性假说。这页提出的是研究课题和可失败的研究路线，不是结论。
 
 ## 历史转移试点（旧线，已暂停）
 
@@ -66,8 +73,8 @@ research/
   pilot-xunkong/                    # StaleBench 年份作用域版本缓存预注册、代码、结果（H5 支持）
   pilot-xunkong-tool/               # FinCacheServe 可变财报答案缓存预注册、代码、结果（H6 负；H7 支持）
 tools/
-  guanbian/                         # 与 SOPLoop 分开的独立工具原型（schema/提示词/校验器）
-tests/                              # 26 个行为/指标/结果回归测试
+  guanbian/                         # 与 SOPLoop 分开的独立工具原型（schema/提示词/标注与场模型校验器）
+tests/                              # 42 个行为/指标/结果/场模型/轨迹回归测试
 ```
 
 ## 快速验证
@@ -75,7 +82,7 @@ tests/                              # 26 个行为/指标/结果回归测试
 要求 Node.js 20+。根目录：
 
 ```bash
-npm test        # 26 个确定性检索/图/指标/结果回归测试
+npm test        # 42 个确定性检索/图/指标/结果/场模型/二阶轨迹回归测试
 npm run verify  # 从 per-question 证据复算两套结果；应输出 ok=true
 ```
 
@@ -95,10 +102,10 @@ npm run verify  # 从 per-question 证据复算两套结果；应输出 ok=true
 
 ## 下一步（建议顺序）
 
-1. **先做 H-CF 弱版本的文本检验**：按 `research/change-field/RESEARCH-PLAN.md` 做 60 个关键词用法的双标注一致性；若码本不能复现，先修码本。
-2. **做矛盾清单**：收集“空即无用”与“旺不为空/动不为空/待出空有用”等冲突条款，检查静态模型 vs 变化场模型何者更能解释原文条件。
-3. **做单个案例的场/迁移重放**：先选 `zengshan-10-wangshuai.md:14` 的求财例；每个节点必须有原文行，不能用结果倒推条件。
-4. **工具 v0 校验**：`tools/guanbian` 的校验器已通过 13 条标注，引文在源文件行范围可命中；下一步加强场模型语义校验与双标注复核，并在结果出来后再决定是否包装为独立 DSH preset。
+1. **第一轮前置已做（2026-12-27）**：60 个关键词用法双标注（主角色 60/60、κ=1.000；同源、非人类；`field` κ=0.746 不稳定）、空/旺/动矛盾清单（13 项：9 M2/2 M1/1 DEF/1 TEXT）、`zengshan-10:14` 求财例重放、GuanBian 场模型语义校验器；见 `research/change-field/{AGREEMENT-ROUND1.md,CONTRADICTION-LIST-KONG-WANG-DONG.md,replays/}`。**这些只支持码本可重复性与“时间/条件不可删”，不是 H-CF 证据。**
+2. **全量标注**：冻结 v0 主角色；`condition_linked`/`field` 若作主变量，先用 v1 码本预注册澄清（隐含条件、field 边界）。
+3. **静态 vs 变化场对照**：预注册 M1 条件属性表 vs M2 时间索引状态+触发的可证伪比较（按篇/案例划分，统计判断条件、应期、反例覆盖率与模型自由度）；静态打平则 H-CF 弱版无增量。
+4. **工具继续独立**：GuanBian 不改 SOPLoop、不自动安装到 profile；是否包装为 DSH preset 等文本/形式比较有结果后再定。
 5. 旧 M1–M4 线暂停；只有新线被独立复核或用户重新指定时才恢复，不能用旧线分数支持 H-CF。
 
 贡献/许可：代码 MIT；本仓库原创研究文字 CC BY 4.0；原典整理本按来源许可保留（详见 [`LICENSE-CONTENT.md`](LICENSE-CONTENT.md) 与源文件头）。

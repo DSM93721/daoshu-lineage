@@ -1,0 +1,193 @@
+{
+  "generatedAt": "2026-12-27T14:39:20.969Z",
+  "seed": 20261227,
+  "chapters": [
+    "research/sources/texts/zengshan-07-dongbian.md",
+    "research/sources/texts/zengshan-10-wangshuai.md",
+    "research/sources/texts/zengshan-26-xunkong.md"
+  ],
+  "chapterSha256": {
+    "research/sources/texts/zengshan-07-dongbian.md": "c1a669fd00870a26357a976e00f8a37b1d1e08d7d15be75cf0136901f0a9b1eb",
+    "research/sources/texts/zengshan-10-wangshuai.md": "ea8316eacf791d014f088062e37d185255153192ca5b0e1275c1c748d4722f58",
+    "research/sources/texts/zengshan-26-xunkong.md": "542c38088e6a9c52c5a4e8bf440155d390fa779a42dc76914a9887f3284c6c99"
+  },
+  "groups": [
+    {
+      "id": "G1_focal",
+      "surfaces": [
+        "用神"
+      ],
+      "quota": 12
+    },
+    {
+      "id": "G2_yuanji",
+      "surfaces": [
+        "元神",
+        "原神",
+        "忌神",
+        "仇神"
+      ],
+      "quota": 12
+    },
+    {
+      "id": "G3_wangshuai",
+      "surfaces": [
+        "旺相",
+        "休囚",
+        "帝旺",
+        "長生",
+        "日月",
+        "日辰",
+        "月建",
+        "旺",
+        "衰"
+      ],
+      "quota": 12
+    },
+    {
+      "id": "G4_dongbian",
+      "surfaces": [
+        "回頭生",
+        "回頭克",
+        "生扶",
+        "克害",
+        "相生",
+        "相克",
+        "動",
+        "變",
+        "化",
+        "靜",
+        "沖",
+        "生",
+        "克"
+      ],
+      "quota": 12
+    },
+    {
+      "id": "G5_kongfu",
+      "surfaces": [
+        "到底空",
+        "旬空",
+        "空亡",
+        "出空",
+        "出旬",
+        "填實",
+        "塡實",
+        "沖空",
+        "實空",
+        "沖實",
+        "合空",
+        "沖起",
+        "值日",
+        "月破",
+        "真空",
+        "伏神",
+        "不現",
+        "空",
+        "伏"
+      ],
+      "quota": 12
+    }
+  ],
+  "selection": {
+    "G1_focal": {
+      "poolSize": 13,
+      "quota": 12,
+      "picked": 12,
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    "G2_yuanji": {
+      "poolSize": 47,
+      "quota": 12,
+      "picked": 12,
+      "indices": [
+        1,
+        5,
+        9,
+        13,
+        17,
+        21,
+        25,
+        29,
+        33,
+        37,
+        41,
+        45
+      ]
+    },
+    "G3_wangshuai": {
+      "poolSize": 29,
+      "quota": 12,
+      "picked": 12,
+      "indices": [
+        1,
+        3,
+        6,
+        8,
+        10,
+        13,
+        15,
+        18,
+        20,
+        22,
+        25,
+        27
+      ]
+    },
+    "G4_dongbian": {
+      "poolSize": 117,
+      "quota": 12,
+      "picked": 12,
+      "indices": [
+        4,
+        14,
+        24,
+        34,
+        43,
+        53,
+        63,
+        73,
+        82,
+        92,
+        102,
+        112
+      ]
+    },
+    "G5_kongfu": {
+      "poolSize": 91,
+      "quota": 12,
+      "picked": 12,
+      "indices": [
+        3,
+        11,
+        18,
+        26,
+        34,
+        41,
+        49,
+        56,
+        64,
+        72,
+        79,
+        87
+      ]
+    }
+  },
+  "total": 60,
+  "occurrencesSha256": "5270d03ba3b5840cd29575c6d62ec064a5616889a7143fc9c60b9c3736f93074",
+  "occurrencesFile": "occurrences.jsonl",
+  "notes": "Prose lines only (excludes headings, source lines, hexagram diagrams). Longest-match tokenization. Stratified equal-spaced selection, then seeded shuffle."
+}
