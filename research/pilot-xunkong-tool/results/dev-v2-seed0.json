@@ -1,0 +1,68 @@
+{
+  "seeds": [
+    0
+  ],
+  "tool_mode": "metric",
+  "rows": {
+    "baseline": [
+      {
+        "policy": "fincacheserve_intent_metric",
+        "requests": 2400,
+        "skipped": 1380,
+        "dep_stale": 0,
+        "wrong": 0,
+        "wrong_entity": 0,
+        "wrong_intent": 0,
+        "wrong_stale": 0,
+        "lookup_ms": 63.851899933069944,
+        "wrong_by_pair": {},
+        "seed": 0
+      }
+    ],
+    "suspend": [
+      {
+        "policy": "suspend_revalidate_intent_metric",
+        "requests": 2400,
+        "skipped": 1916,
+        "dep_stale": 1465,
+        "wrong": 0,
+        "wrong_entity": 0,
+        "wrong_intent": 0,
+        "wrong_stale": 0,
+        "lookup_ms": 101.985400688136,
+        "wrong_by_pair": {},
+        "seed": 0,
+        "revalidation_checks": 1465,
+        "reactivations": 1465,
+        "rejected_suspended": 556,
+        "active_hits": 451
+      }
+    ]
+  },
+  "aggregate": {
+    "baseline": {
+      "requests": 2400,
+      "skipped": 1380,
+      "skip_rate": 0.575,
+      "wrong": 0,
+      "wrong_rate": 0.0,
+      "dep_stale": 0,
+      "correct_skips": 1380,
+      "correct_skip_rate": 0.575
+    },
+    "suspend": {
+      "requests": 2400,
+      "skipped": 1916,
+      "skip_rate": 0.7983333333333333,
+      "wrong": 0,
+      "wrong_rate": 0.0,
+      "dep_stale": 1465,
+      "correct_skips": 1916,
+      "correct_skip_rate": 0.7983333333333333,
+      "revalidation_checks": 1465,
+      "reactivations": 1465,
+      "rejected_suspended": 556,
+      "active_hits": 451
+    }
+  }
+}

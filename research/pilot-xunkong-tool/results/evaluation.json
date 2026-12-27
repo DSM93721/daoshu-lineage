@@ -1,0 +1,161 @@
+{
+  "seeds": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "tool_mode": "metric",
+  "rows": {
+    "baseline": [
+      {
+        "policy": "fincacheserve_intent_metric",
+        "requests": 2400,
+        "skipped": 1399,
+        "dep_stale": 0,
+        "wrong": 0,
+        "wrong_entity": 0,
+        "wrong_intent": 0,
+        "wrong_stale": 0,
+        "lookup_ms": 65.82659957348369,
+        "wrong_by_pair": {},
+        "seed": 1
+      },
+      {
+        "policy": "fincacheserve_intent_metric",
+        "requests": 2400,
+        "skipped": 1446,
+        "dep_stale": 0,
+        "wrong": 0,
+        "wrong_entity": 0,
+        "wrong_intent": 0,
+        "wrong_stale": 0,
+        "lookup_ms": 66.72150010126643,
+        "wrong_by_pair": {},
+        "seed": 2
+      },
+      {
+        "policy": "fincacheserve_intent_metric",
+        "requests": 2400,
+        "skipped": 1437,
+        "dep_stale": 0,
+        "wrong": 0,
+        "wrong_entity": 0,
+        "wrong_intent": 0,
+        "wrong_stale": 0,
+        "lookup_ms": 75.6294006423559,
+        "wrong_by_pair": {},
+        "seed": 3
+      },
+      {
+        "policy": "fincacheserve_intent_metric",
+        "requests": 2400,
+        "skipped": 1414,
+        "dep_stale": 0,
+        "wrong": 0,
+        "wrong_entity": 0,
+        "wrong_intent": 0,
+        "wrong_stale": 0,
+        "lookup_ms": 66.55819973093458,
+        "wrong_by_pair": {},
+        "seed": 4
+      }
+    ],
+    "suspend": [
+      {
+        "policy": "suspend_revalidate_intent_metric",
+        "requests": 2400,
+        "skipped": 1885,
+        "dep_stale": 1305,
+        "wrong": 4,
+        "wrong_entity": 0,
+        "wrong_intent": 0,
+        "wrong_stale": 4,
+        "lookup_ms": 102.04020055243745,
+        "wrong_by_pair": {},
+        "seed": 1,
+        "revalidation_checks": 1305,
+        "reactivations": 1305,
+        "rejected_suspended": 1404,
+        "active_hits": 580
+      },
+      {
+        "policy": "suspend_revalidate_intent_metric",
+        "requests": 2400,
+        "skipped": 1905,
+        "dep_stale": 999,
+        "wrong": 28,
+        "wrong_entity": 0,
+        "wrong_intent": 0,
+        "wrong_stale": 28,
+        "lookup_ms": 127.13169964263216,
+        "wrong_by_pair": {},
+        "seed": 2,
+        "revalidation_checks": 999,
+        "reactivations": 999,
+        "rejected_suspended": 1890,
+        "active_hits": 906
+      },
+      {
+        "policy": "suspend_revalidate_intent_metric",
+        "requests": 2400,
+        "skipped": 1893,
+        "dep_stale": 1287,
+        "wrong": 0,
+        "wrong_entity": 0,
+        "wrong_intent": 0,
+        "wrong_stale": 0,
+        "lookup_ms": 108.86299988487735,
+        "wrong_by_pair": {},
+        "seed": 3,
+        "revalidation_checks": 1287,
+        "reactivations": 1287,
+        "rejected_suspended": 761,
+        "active_hits": 606
+      },
+      {
+        "policy": "suspend_revalidate_intent_metric",
+        "requests": 2400,
+        "skipped": 1872,
+        "dep_stale": 1174,
+        "wrong": 1,
+        "wrong_entity": 0,
+        "wrong_intent": 0,
+        "wrong_stale": 1,
+        "lookup_ms": 109.82939990935847,
+        "wrong_by_pair": {},
+        "seed": 4,
+        "revalidation_checks": 1174,
+        "reactivations": 1174,
+        "rejected_suspended": 1454,
+        "active_hits": 698
+      }
+    ]
+  },
+  "aggregate": {
+    "baseline": {
+      "requests": 9600,
+      "skipped": 5696,
+      "skip_rate": 0.5933333333333334,
+      "wrong": 0,
+      "wrong_rate": 0.0,
+      "dep_stale": 0,
+      "correct_skips": 5696,
+      "correct_skip_rate": 0.5933333333333334
+    },
+    "suspend": {
+      "requests": 9600,
+      "skipped": 7555,
+      "skip_rate": 0.7869791666666667,
+      "wrong": 33,
+      "wrong_rate": 0.0034375,
+      "dep_stale": 4765,
+      "correct_skips": 7522,
+      "correct_skip_rate": 0.7835416666666667,
+      "revalidation_checks": 4765,
+      "reactivations": 4765,
+      "rejected_suspended": 5509,
+      "active_hits": 2790
+    }
+  }
+}

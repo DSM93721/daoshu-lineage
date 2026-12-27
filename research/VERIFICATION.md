@@ -43,3 +43,14 @@
 - 事后更强基线：B2-date-aware（保留全部、按年份过滤）acc=1/stale=0/refetch=0/slots=2.126068；B4 acc=1/stale=0/refetch=178(4.1531%)/slots=2.000000。故“挂起优于永久保留”只在 K 受限或 B2“总用最新”口径下成立。
 - 其他边界：`final_year` 同时是观察时点和最后有效期终点；全部查询是一次性离线评估，“重新启用”不是在线状态转移；上游 StaleBench 提交与网络来源未由复核者独立联网核对（本地元数据仅佐证行数/CC0）。
 - 最终工作树测试：`node --test tests/english.test.mjs tests/chinese.test.mjs tests/dongyao.test.mjs tests/xunkong.test.mjs` → **19/19 pass**；两个旧 verify 仍为 24/24、32/32。
+
+## M3b 可变文档答案缓存复核（2026-12-27）
+
+- 复核者：独立 fresh 子代理 `verify-xunkong-tool`，只收到 `pilot-xunkong-tool/VERIFICATION-PACKET.md` 与原始证据，不继承主代理结论；只读检查，未修改工作区文件。它独立核对 GitHub API 提交、15/15 本地 blob、外部仓库 8/8 测试，并用独立脚本重跑 H6/H7。
+- 外部工作负载：`shravan1996/ship-the-paper-answer-cache` 提交 `e443fa98269f114c80db40bbe3228c63df1a1810`，MIT；本地 15/15 blob 匹配，8/8 tests PASS。它是合成可变财报工作负载，不是 SEC 真实数据。
+- H6：seeds 1–4 baseline skip 5,696/9,600=59.3333%、wrong 0；处理 skip 7,555=78.6979%、wrong **33**（0.34375%），33 个全为 `wrong_stale`、全为 `risk_change`，逐例 `cur_risk_changed=0`、`prev_risk_changed=1`、`changed_docs=1`、`evidence_stale=0`。H6a 失败，**H6 REFUTED**。
+- H7：seeds 5–8 baseline skip 5,672/9,600=59.0833%、wrong 0；处理 skip **7,715**=80.3646%、wrong **0**；增益 21.2813pp，H7a/b/c 全过，**H7 SUPPORTED**。
+- 计数：H7 处理臂 dep_stale=5,700、revalidation_checks=5,700、reactivations=5,700、rejected_suspended=2,149、active_hits=2,015；重跑只有 lookup_ms 浮动，其余逐项一致。
+- 口径修正：`dependency_stale` 代码定义为 version OR evidence OR tool fingerprint 任一过期；H7 复核分解 version-stale 5,700、evidence-stale 5,641、tool-stale 0，不能写成“只看版本”。若沿用外部 zero-dependency-stale 门槛，H7 处理臂不满足。`lookup_ms` 是每 seed 累计值；换算为 H7 baseline 0.0272 ms/请求、处理 0.0443 ms/请求（详见 `pilot-xunkong-tool/AMENDMENT-01.md`）。
+- 反作弊：源码审查确认策略 lookup 不读 `e.answer`/`fresh`，只读 ctx/corpus/index 与条目版本/指纹/qvec；风险重验覆盖 `doc_versions` 全量 `#risk`；使用工作负载现成指纹，无额外模型调用。
+- 最终工作树测试：`node --test tests/english.test.mjs tests/chinese.test.mjs tests/dongyao.test.mjs tests/xunkong.test.mjs tests/xunkong-tool.test.mjs` → **22/22 pass**；两个旧 verify 仍为 24/24、32/32。

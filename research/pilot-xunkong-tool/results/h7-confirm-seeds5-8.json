@@ -1,0 +1,161 @@
+{
+  "seeds": [
+    5,
+    6,
+    7,
+    8
+  ],
+  "tool_mode": "metric",
+  "rows": {
+    "baseline": [
+      {
+        "policy": "fincacheserve_intent_metric",
+        "requests": 2400,
+        "skipped": 1389,
+        "dep_stale": 0,
+        "wrong": 0,
+        "wrong_entity": 0,
+        "wrong_intent": 0,
+        "wrong_stale": 0,
+        "lookup_ms": 65.46029992750846,
+        "wrong_by_pair": {},
+        "seed": 5
+      },
+      {
+        "policy": "fincacheserve_intent_metric",
+        "requests": 2400,
+        "skipped": 1386,
+        "dep_stale": 0,
+        "wrong": 0,
+        "wrong_entity": 0,
+        "wrong_intent": 0,
+        "wrong_stale": 0,
+        "lookup_ms": 65.77079990529455,
+        "wrong_by_pair": {},
+        "seed": 6
+      },
+      {
+        "policy": "fincacheserve_intent_metric",
+        "requests": 2400,
+        "skipped": 1420,
+        "dep_stale": 0,
+        "wrong": 0,
+        "wrong_entity": 0,
+        "wrong_intent": 0,
+        "wrong_stale": 0,
+        "lookup_ms": 64.00830036727712,
+        "wrong_by_pair": {},
+        "seed": 7
+      },
+      {
+        "policy": "fincacheserve_intent_metric",
+        "requests": 2400,
+        "skipped": 1477,
+        "dep_stale": 0,
+        "wrong": 0,
+        "wrong_entity": 0,
+        "wrong_intent": 0,
+        "wrong_stale": 0,
+        "lookup_ms": 65.7008994021453,
+        "wrong_by_pair": {},
+        "seed": 8
+      }
+    ],
+    "suspend": [
+      {
+        "policy": "suspend_revalidate_intent_metric",
+        "requests": 2400,
+        "skipped": 1928,
+        "dep_stale": 1423,
+        "wrong": 0,
+        "wrong_entity": 0,
+        "wrong_intent": 0,
+        "wrong_stale": 0,
+        "lookup_ms": 108.5392000968568,
+        "wrong_by_pair": {},
+        "seed": 5,
+        "revalidation_checks": 1423,
+        "reactivations": 1423,
+        "rejected_suspended": 591,
+        "active_hits": 505
+      },
+      {
+        "policy": "suspend_revalidate_intent_metric",
+        "requests": 2400,
+        "skipped": 1921,
+        "dep_stale": 1453,
+        "wrong": 0,
+        "wrong_entity": 0,
+        "wrong_intent": 0,
+        "wrong_stale": 0,
+        "lookup_ms": 105.2307999052573,
+        "wrong_by_pair": {},
+        "seed": 6,
+        "revalidation_checks": 1453,
+        "reactivations": 1453,
+        "rejected_suspended": 774,
+        "active_hits": 468
+      },
+      {
+        "policy": "suspend_revalidate_intent_metric",
+        "requests": 2400,
+        "skipped": 1918,
+        "dep_stale": 1341,
+        "wrong": 0,
+        "wrong_entity": 0,
+        "wrong_intent": 0,
+        "wrong_stale": 0,
+        "lookup_ms": 107.76809978415258,
+        "wrong_by_pair": {},
+        "seed": 7,
+        "revalidation_checks": 1341,
+        "reactivations": 1341,
+        "rejected_suspended": 434,
+        "active_hits": 577
+      },
+      {
+        "policy": "suspend_revalidate_intent_metric",
+        "requests": 2400,
+        "skipped": 1948,
+        "dep_stale": 1483,
+        "wrong": 0,
+        "wrong_entity": 0,
+        "wrong_intent": 0,
+        "wrong_stale": 0,
+        "lookup_ms": 104.14650102029555,
+        "wrong_by_pair": {},
+        "seed": 8,
+        "revalidation_checks": 1483,
+        "reactivations": 1483,
+        "rejected_suspended": 350,
+        "active_hits": 465
+      }
+    ]
+  },
+  "aggregate": {
+    "baseline": {
+      "requests": 9600,
+      "skipped": 5672,
+      "skip_rate": 0.5908333333333333,
+      "wrong": 0,
+      "wrong_rate": 0.0,
+      "dep_stale": 0,
+      "correct_skips": 5672,
+      "correct_skip_rate": 0.5908333333333333
+    },
+    "suspend": {
+      "requests": 9600,
+      "skipped": 7715,
+      "skip_rate": 0.8036458333333333,
+      "wrong": 0,
+      "wrong_rate": 0.0,
+      "dep_stale": 5700,
+      "correct_skips": 7715,
+      "correct_skip_rate": 0.8036458333333333,
+      "revalidation_checks": 5700,
+      "reactivations": 5700,
+      "rejected_suspended": 2149,
+      "active_hits": 2015
+    }
+  }
+}

@@ -6,6 +6,7 @@
 
 - 已复读《增删卜易》《卜筮正宗》中的用神、原神/忌神/仇神、旺衰、两现、动变、旬空、飞伏神等章，抽出六个候选机制；**旬空—挂起待重验（M3）** 与 **动爻—选择性传播（M4）** 都已完成符号层试点，见 [`research/TRANSFER-MAP.md`](research/TRANSFER-MAP.md)。
 - **旬空—挂起待重验（M3）** 在 StaleBench/TempLAMA test 派生的年份作用域版本缓存任务上 H5 支持：每事实 2 槽的挂起策略准确率 100%、陈旧率 0%、重取 178/4,286（4.15%）；立即删除+重取为 100%/重取 55.18%，永久保留总用最新为准确率 44.82%/陈旧 55.18%；51.03% 的查询靠重新启用旧版本答对。边界：oracle 同事实键、版本级评分；保留全部且按年份过滤的事后基线可做到 0 重取而用 2.126 槽；固定 TTL 调到 10 年与挂起相同。见 [`research/pilot-xunkong/`](research/pilot-xunkong/README.md)。
+- **旬空—挂起待重验（M3b）** 在 FinCacheServe 公开伴随的可变财报答案缓存上完成续作：原始 H6 在 seeds 1–4 上因漏掉未检索到的上一季度风险依赖而出现 33 个错误答案，**H6 判负**；修复依赖重验后，新 seeds 5–8 上处理臂 wrong=0、skip 80.36% 对强基线 59.08%（+21.28pp），**H7 支持**。处理臂 `dep_stale=5,700`（version/evidence/tool 任一过期；evidence-stale 5,641、tool-stale 0）：若沿用外部仓库“zero dependency-stale”口径则不满足；这是合成数据、非真实 LLM/工具延迟。见 [`research/pilot-xunkong-tool/`](research/pilot-xunkong-tool/README.md)。
 - **动爻—选择性传播（M4）** 已完成一个符号知识维护试点：在 MQuAKE-CF-3k-v2 的共享知识图上，3,000 批编辑、21,649 条长度 2–4 路径查询，选择性传播与每批全量重建在全部检查点 **0 个不一致**；累计重算 64,918 次对 64,947,000 次（0.100%），路径键查表 202,244 次对 188,666,299 次（0.107%）。最终 stale 错误率 96.87%、只沿第一跳传播的 local-only 错误率 44.54%。这是**符号 KG 维护**结果，不是 LLM/Agent 问答或性能提升。见 [`research/pilot-dongyao/`](research/pilot-dongyao/README.md)。
 - 第一个试点把“先定用神、再由原神桥接”操作化为**目标锚定实体图检索**，在 MuSiQue dev（n=2,101 个测试题、原始候选段内重排，最多 20 段；16 题为 17–19 段）上**未胜过强基线**：BM25+RM3 的 Support Recall@5 为 60.56%，锚定图为 58.89%，差 **−1.67pp**（95% CI [−2.53, −0.83]），预注册门槛失败。锚定图比非锚定图高 +0.67pp（CI [0.30, 1.05]），但这只是次要描述性比较；剔除 15 条短列表后主差为 −1.61pp，结论不变。见 [`research/pilot-yongshen/`](research/pilot-yongshen/README.md)。
 - 第二个中文试点使用 C-MTEB/T2Retrieval，意图检验“锚定图是否为 RM3 的增量”。审计发现该语料 **118,605 篇标题全为空**，预注册的标题锚点在 3,000 题中触发 0 次，锚定臂退化为各自基线，**主假设不可检验**；不是中文上已被否证。A/B/C 对照中 BM25+RM3 仍优于 BM25（+1.14pp，CI [0.70, 1.59]），均匀图没有稳定增益。见 [`research/pilot-yongshen-zh/`](research/pilot-yongshen-zh/README.md) 与 [`AMENDMENT-01.md`](research/pilot-yongshen-zh/AMENDMENT-01.md)。
@@ -21,7 +22,7 @@
 | 旺衰、月建日辰 | 同上 节 3 | 条件化证据权重、时间/状态敏感记忆 | 未试 |
 | 用神两现的取舍 | 同上 节 4 | 多候选消歧、时机依赖 | 试点里只做了 BM25 并列打破，远不忠实 |
 | 动爻/之变 | 同上 节 5 | 最小依赖更新、选择性传播 | 已试（符号 KG）：H4 支持；未做 LLM/Agent |
-| 旬空/出空/填实 | 同上 节 6 | 挂起待重验的记忆/缓存状态 | 已试（符号版本缓存）：H5 支持；未做 LLM/Agent/真实工具 |
+| 旬空/出空/填实 | 同上 节 6 | 挂起待重验的记忆/缓存状态 | 已试（StaleBench 符号版本缓存 H5 支持；FinCacheServe 合成缓存 H6 负、H7 支持）；未做 LLM/Agent/真实工具 |
 | 飞伏神 | 同上 节 7 | 目标缺失时回退规范母表/schema | 未试 |
 
 完整优先级与每个候选的失败判据见 [`research/TRANSFER-MAP.md`](research/TRANSFER-MAP.md)。我没有把“名词相似”当作机制成立：凡是只把既有 TTL、图检索或时间衰减换成中文名，都应被降级为再表述。
@@ -48,7 +49,8 @@ research/
   pilot-yongshen-zh/                # T2Retrieval 预注册、修订、代码、结果（不可检验）
   pilot-dongyao/                    # MQuAKE 符号知识图上的选择性传播预注册、代码、结果（H4 支持）
   pilot-xunkong/                    # StaleBench 年份作用域版本缓存预注册、代码、结果（H5 支持）
-tests/                              # 19 个行为/指标/结果回归测试
+  pilot-xunkong-tool/               # FinCacheServe 可变财报答案缓存预注册、代码、结果（H6 负；H7 支持）
+tests/                              # 22 个行为/指标/结果回归测试
 ```
 
 ## 快速验证
@@ -56,7 +58,7 @@ tests/                              # 19 个行为/指标/结果回归测试
 要求 Node.js 20+。根目录：
 
 ```bash
-npm test        # 19 个确定性检索/图/指标/结果回归测试
+npm test        # 22 个确定性检索/图/指标/结果回归测试
 npm run verify  # 从 per-question 证据复算两套结果；应输出 ok=true
 ```
 
@@ -77,7 +79,7 @@ npm run verify  # 从 per-question 证据复算两套结果；应输出 ok=true
 
 ## 下一步（建议顺序）
 
-1. **M3 旬空（续）**：符号版本缓存已得到 H5 支持；下一步必须在真实工具结果缓存、带版本号/更新事件的 API，或 StaleWorld 类静默漂移任务上预注册“暂时不可用—触发再验证—恢复”，并给出真实重取延迟/token 成本；本轮没有证明挂起普适优于 date-aware 全量保留或长 TTL。
+1. **M3 旬空（续）**：符号版本缓存 H5 与合成可变文档缓存 H7 已支持；H6 负结果说明重验必须覆盖未出现在检索证据中的依赖文档。下一步必须在真实工具/API 或 StaleWorld 类静默漂移任务上预注册，给出真实重取延迟/token 成本，并同时报告版本级 `dep_stale` 与答案级 wrong；本轮没有证明挂起普适优于 date-aware 全量保留或长 TTL。
 2. **M4 动爻（续）**：符号图维护已得到支持；下一步才是在真实 LLM/Agent 依赖图、工具结果缓存或长时程记忆上，用同一预注册口径检验选择性传播是否仍省操作且不丢正确性。若全量重建在真实任务上同样便宜，则放弃该转译。
 3. 只有拿到一个有真实标题字段的中文检索基准后，才重开 M1 的中文标题锚定检验；不要把本轮 T2Retrieval 的结果改口成锚定方法已被证伪。
 
