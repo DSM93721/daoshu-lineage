@@ -1,0 +1,91 @@
+{
+  "generated_at": "2026-12-27T12:46:30.018Z",
+  "node": "v26.15.0",
+  "dataset": {
+    "path_basename": "MQuAKE-CF-3k-v2.json",
+    "sha256": "f82091cbb668cef8f2537f79f1768af1840184450b347ff8c344336090ddc71e",
+    "bytes": 15383628,
+    "cases": 3000,
+    "initial_facts": 3784
+  },
+  "preregistration": "research/pilot-dongyao/PREREGISTRATION.md",
+  "primary": {
+    "name": "primary_paths_len2-4",
+    "n_queries": 21649,
+    "n_batches": 3000,
+    "initial_nonempty_answers": 21649,
+    "selective": {
+      "recomputes": 64918,
+      "lookups": 202244,
+      "rev_visits": 43269,
+      "dep_removals": 138646,
+      "dep_additions": 134123,
+      "mismatch_vs_global_total": 0,
+      "mismatch_checkpoints": 0
+    },
+    "global": {
+      "recomputes": 64947000,
+      "lookups": 188666299
+    },
+    "ratios": {
+      "recomputes": 0.0009995534820699955,
+      "lookups": 0.0010719667533203691
+    },
+    "affected_per_batch": {
+      "min": 0,
+      "median": 3,
+      "p95": 24,
+      "max": 3826
+    },
+    "baselines": {
+      "stale_mismatch_total": 57414045,
+      "local_only_mismatch_total": 39306100
+    },
+    "diagnostics": {
+      "no_negative_dependency_mismatch_total": 2286118,
+      "no_negative_dependency_mismatch_checkpoints": 2936
+    },
+    "elapsed_ms": 109332.677
+  },
+  "secondary": {
+    "name": "secondary_mquake_question_paths",
+    "n_queries": 3000,
+    "n_batches": 3000,
+    "initial_nonempty_answers": 3000,
+    "selective": {
+      "recomputes": 9187,
+      "lookups": 27513,
+      "rev_visits": 6187,
+      "dep_removals": 18919,
+      "dep_additions": 18919,
+      "mismatch_vs_global_total": 0,
+      "mismatch_checkpoints": 0
+    },
+    "global": {
+      "recomputes": 9000000,
+      "lookups": 25123823
+    },
+    "ratios": {
+      "recomputes": 0.0010207777777777778,
+      "lookups": 0.001095096076739595
+    },
+    "affected_per_batch": {
+      "min": 0,
+      "median": 1,
+      "p95": 3,
+      "max": 494
+    },
+    "baselines": {
+      "stale_mismatch_total": 8079039,
+      "local_only_mismatch_total": 4984741
+    },
+    "diagnostics": {
+      "no_negative_dependency_mismatch_total": 567121,
+      "no_negative_dependency_mismatch_checkpoints": 2936
+    },
+    "elapsed_ms": 25696.86739999999
+  },
+  "primary_final_answers_sha256": "502ce0691b263e13642555c1c23fd6fe0ed7bfe3c50b0e9d6f83b1d55c95f555",
+  "q1_pass": true,
+  "q2_pass": true
+}

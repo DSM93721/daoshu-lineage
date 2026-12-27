@@ -1,0 +1,19 @@
+{
+  "q1_correctness": true,
+  "q2_cost": true,
+  "q3_baselines_need_update": true,
+  "q4_negative_dependency_diagnostic": true,
+  "h4_supported": true,
+  "thresholds": {
+    "recompute_ratio_max": 0.05,
+    "lookup_ratio_max": 0.05
+  },
+  "observed": {
+    "mismatch_total": 0,
+    "recompute_ratio": 0.0009995534820699955,
+    "lookup_ratio": 0.0010719667533203691,
+    "stale_final_error_rate": 0.9687283477296873,
+    "local_only_final_error_rate": 0.4454247309344542,
+    "no_negative_dependency_mismatch_total": 2286118
+  }
+}

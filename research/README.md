@@ -9,6 +9,7 @@
 3. [`pilot-yongshen/`](pilot-yongshen/README.md)：把“用神/原神/忌神”转成目标锚定图检索；MuSiQue dev 测试 n=2,101，预注册失败（强 RM3 占优）。
 4. [`pilot-yongshen-zh/`](pilot-yongshen-zh/README.md)：中文 T2Retrieval；原假设的主比较因语料标题全空而不可检验，附 A/B/C 描述性对照。
 5. [`ANALYSIS-CORRECTIONS.md`](ANALYSIS-CORRECTIONS.md)：预注册后发现的 bootstrap 实现修正与中文数据缺陷，二者分开记录。
+6. [`pilot-dongyao/`](pilot-dongyao/README.md)：把“动爻”转成知识图上的选择性传播；MQuAKE-CF-3k-v2 符号 KG 上 H4 得到支持（0 不一致、重算/查表约 0.1%）。这是符号维护结果，不是 LLM/Agent 性能。
 
 ## 已做的选择及代价
 
@@ -20,4 +21,5 @@
 ## 还没有做的
 
 - 端到端问答/阅读器或 Agent 任务；全角色/工具调用成本；真实交互记忆；多语言以外的分布。
-- M2–M6 的实验。M3（旬空—挂起待重验）是下一轮成本最低、最贴近 Agent 主线的候选，见 `TRANSFER-MAP.md` 的预注册草稿。
+- M2、M3、M5、M6 的实验。M3（旬空—挂起待重验）是下一轮成本最低、最贴近 Agent 主线的候选，见 `TRANSFER-MAP.md` 的预注册草稿；M4 只完成了符号 KG 版本。
+- M4 的 LLM/Agent 版本：真实依赖图抽取、工具结果缓存、长时程记忆、按需重建与真实成本；当前只有符号图操作计数。
