@@ -1,0 +1,13 @@
+{
+  "n_queries": 3160,
+  "final_global_empty": 182,
+  "final_global_nonempty": 2978,
+  "stale_final_errors": 2635,
+  "local_only_final_errors": 2622,
+  "stale_final_error_rate": 0.8338607594936709,
+  "local_only_final_error_rate": 0.829746835443038,
+  "stale_final_errors_on_defined": 2453,
+  "local_only_final_errors_on_defined": 2445,
+  "stale_final_error_rate_on_defined": 0.8237071860308932,
+  "local_only_final_error_rate_on_defined": 0.8210208193418401
+}

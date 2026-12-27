@@ -12,6 +12,7 @@
 6. [`pilot-dongyao/`](pilot-dongyao/README.md)：把“动爻”转成知识图上的选择性传播；MQuAKE-CF-3k-v2 符号 KG 上 H4 得到支持（0 不一致、重算/查表约 0.1%）。这是符号维护结果，不是 LLM/Agent 性能。
 7. [`pilot-xunkong/`](pilot-xunkong/README.md)：把“旬空”转成 StaleBench/TempLAMA 年份作用域版本缓存；K=2 挂起策略准确率 100%、重取 4.15%，H5 支持。边界：oracle 同事实键、版本级评分；date-aware 全量保留可 0 重取，TTL=10 与挂起相同。
 8. [`pilot-xunkong-tool/`](pilot-xunkong-tool/README.md)：把“旬空”续作到 FinCacheServe 合成可变财报答案缓存；H6 因漏掉未检索到的上一季度风险依赖错 33 判负；修复后 H7 在新 seeds 上 wrong=0、skip 80.36% vs 59.08%，支持；`dep_stale=5,700`（version/evidence/tool）口径不满足外部 zero-dep-stale。
+9. [`pilot-dongyao-t/`](pilot-dongyao-t/README.md)：H4 选择性传播在 MQuAKE-T 时序更新图上的复现（H8 支持；排除 1 个冲突 case；0 不一致、重算/查表约 0.1%）。与 CF-3k 同仓库，存在 10 问题/239 三元组重叠，不是完全独立域。
 
 ## 已做的选择及代价
 
@@ -23,5 +24,5 @@
 ## 还没有做的
 
 - 端到端问答/阅读器或 Agent 任务；全角色/工具调用成本；真实交互记忆；多语言以外的分布。
-- M2、M5、M6 的实验。M3 已有 StaleBench 符号版本缓存与 FinCacheServe 合成可变财报缓存；M4 只有符号 KG；真实工具结果缓存、静默过期、真实 LLM/Agent 依赖图仍未做。
+- M2、M5、M6 的实验。M3 已有 StaleBench 符号版本缓存与 FinCacheServe 合成可变财报缓存；M4 已有 MQuAKE-CF-3k 与 MQuAKE-T 两个符号 KG 复现；真实工具结果缓存、静默过期、真实 LLM/Agent 依赖图仍未做。
 - M4 的 LLM/Agent 版本：真实依赖图抽取、工具结果缓存、长时程记忆、按需重建与真实成本；当前只有符号图操作计数。

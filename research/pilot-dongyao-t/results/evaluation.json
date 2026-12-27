@@ -1,0 +1,94 @@
+{
+  "generated_at": "2026-12-27T13:39:40.013Z",
+  "node": "v26.15.0",
+  "dataset": {
+    "path_basename": "MQuAKE-T.json",
+    "sha256": "58500a1d4aaf9e036c23a1d9dd6be2d73d693e35a695614842f211ea5aff59f2",
+    "bytes": 8889248,
+    "cases": 1867,
+    "initial_facts": 1917,
+    "excluded_cases": [
+      424
+    ]
+  },
+  "preregistration": "research/pilot-dongyao-t/PREREGISTRATION.md",
+  "primary": {
+    "name": "primary_paths_len2-4",
+    "n_queries": 3160,
+    "n_batches": 1867,
+    "initial_nonempty_answers": 3160,
+    "selective": {
+      "recomputes": 5916,
+      "lookups": 13985,
+      "rev_visits": 2756,
+      "dep_removals": 6617,
+      "dep_additions": 6560,
+      "mismatch_vs_global_total": 0,
+      "mismatch_checkpoints": 0
+    },
+    "global": {
+      "recomputes": 5899720,
+      "lookups": 13589242
+    },
+    "ratios": {
+      "recomputes": 0.0010027594529909893,
+      "lookups": 0.001029122890003725
+    },
+    "affected_per_batch": {
+      "min": 0,
+      "median": 0,
+      "p95": 1,
+      "max": 240
+    },
+    "baselines": {
+      "stale_mismatch_total": 4416155,
+      "local_only_mismatch_total": 4401484
+    },
+    "diagnostics": {
+      "no_negative_dependency_mismatch_total": 21,
+      "no_negative_dependency_mismatch_checkpoints": 21
+    },
+    "elapsed_ms": 6195.6481
+  },
+  "secondary": {
+    "name": "secondary_mquake_question_paths",
+    "n_queries": 1867,
+    "n_batches": 1867,
+    "initial_nonempty_answers": 1867,
+    "selective": {
+      "recomputes": 3736,
+      "lookups": 8371,
+      "rev_visits": 1869,
+      "dep_removals": 4188,
+      "dep_additions": 4188,
+      "mismatch_vs_global_total": 0,
+      "mismatch_checkpoints": 0
+    },
+    "global": {
+      "recomputes": 3485689,
+      "lookups": 7809661
+    },
+    "ratios": {
+      "recomputes": 0.0010718110537113322,
+      "lookups": 0.0010718775117127364
+    },
+    "affected_per_batch": {
+      "min": 0,
+      "median": 0,
+      "p95": 1,
+      "max": 91
+    },
+    "baselines": {
+      "stale_mismatch_total": 3073012,
+      "local_only_mismatch_total": 3068910
+    },
+    "diagnostics": {
+      "no_negative_dependency_mismatch_total": 21,
+      "no_negative_dependency_mismatch_checkpoints": 21
+    },
+    "elapsed_ms": 5888.4051
+  },
+  "primary_final_answers_sha256": "1aebba8e369fa1babcead4237fb315c22a23f5f849fb1cfa1120a681bfe25d8e",
+  "q1_pass": true,
+  "q2_pass": true
+}

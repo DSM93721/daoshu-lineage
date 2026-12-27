@@ -8,6 +8,7 @@
 - **旬空—挂起待重验（M3）** 在 StaleBench/TempLAMA test 派生的年份作用域版本缓存任务上 H5 支持：每事实 2 槽的挂起策略准确率 100%、陈旧率 0%、重取 178/4,286（4.15%）；立即删除+重取为 100%/重取 55.18%，永久保留总用最新为准确率 44.82%/陈旧 55.18%；51.03% 的查询靠重新启用旧版本答对。边界：oracle 同事实键、版本级评分；保留全部且按年份过滤的事后基线可做到 0 重取而用 2.126 槽；固定 TTL 调到 10 年与挂起相同。见 [`research/pilot-xunkong/`](research/pilot-xunkong/README.md)。
 - **旬空—挂起待重验（M3b）** 在 FinCacheServe 公开伴随的可变财报答案缓存上完成续作：原始 H6 在 seeds 1–4 上因漏掉未检索到的上一季度风险依赖而出现 33 个错误答案，**H6 判负**；修复依赖重验后，新 seeds 5–8 上处理臂 wrong=0、skip 80.36% 对强基线 59.08%（+21.28pp），**H7 支持**。处理臂 `dep_stale=5,700`（version/evidence/tool 任一过期；evidence-stale 5,641、tool-stale 0）：若沿用外部仓库“zero dependency-stale”口径则不满足；这是合成数据、非真实 LLM/工具延迟。见 [`research/pilot-xunkong-tool/`](research/pilot-xunkong-tool/README.md)。
 - **动爻—选择性传播（M4）** 已完成一个符号知识维护试点：在 MQuAKE-CF-3k-v2 的共享知识图上，3,000 批编辑、21,649 条长度 2–4 路径查询，选择性传播与每批全量重建在全部检查点 **0 个不一致**；累计重算 64,918 次对 64,947,000 次（0.100%），路径键查表 202,244 次对 188,666,299 次（0.107%）。最终 stale 错误率 96.87%、只沿第一跳传播的 local-only 错误率 44.54%。这是**符号 KG 维护**结果，不是 LLM/Agent 问答或性能提升。见 [`research/pilot-dongyao/`](research/pilot-dongyao/README.md)。
+- **动爻复现（H8）**：在第二个公开数据 MQuAKE-T（排除 1 个 new 冲突 case 424）的 1,867 个时序更新批次上，3,160 条长度 2–4 路径查询同样复现：选择性传播与全量重建 0 不一致，重算 5,916 对 5,899,720（0.1003%），查表 13,985 对 13,589,242（0.1029%）。MQuAKE-T 与 CF-3k 同仓库，存在 10 个问题/239 个三元组重叠，不是完全独立域。见 [`research/pilot-dongyao-t/`](research/pilot-dongyao-t/README.md)。
 - 第一个试点把“先定用神、再由原神桥接”操作化为**目标锚定实体图检索**，在 MuSiQue dev（n=2,101 个测试题、原始候选段内重排，最多 20 段；16 题为 17–19 段）上**未胜过强基线**：BM25+RM3 的 Support Recall@5 为 60.56%，锚定图为 58.89%，差 **−1.67pp**（95% CI [−2.53, −0.83]），预注册门槛失败。锚定图比非锚定图高 +0.67pp（CI [0.30, 1.05]），但这只是次要描述性比较；剔除 15 条短列表后主差为 −1.61pp，结论不变。见 [`research/pilot-yongshen/`](research/pilot-yongshen/README.md)。
 - 第二个中文试点使用 C-MTEB/T2Retrieval，意图检验“锚定图是否为 RM3 的增量”。审计发现该语料 **118,605 篇标题全为空**，预注册的标题锚点在 3,000 题中触发 0 次，锚定臂退化为各自基线，**主假设不可检验**；不是中文上已被否证。A/B/C 对照中 BM25+RM3 仍优于 BM25（+1.14pp，CI [0.70, 1.59]），均匀图没有稳定增益。见 [`research/pilot-yongshen-zh/`](research/pilot-yongshen-zh/README.md) 与 [`AMENDMENT-01.md`](research/pilot-yongshen-zh/AMENDMENT-01.md)。
 - 因此本仓库目前**没有“已提升现代 AI/Agent 性能”的结论**。得到的是可复用资产：原典结构读法、两个检索预注册结果（一个负、一个不可检验）、两个符号层维护/缓存试点，以及下一轮更贴近真实 Agent 记忆与调度的实验设计。
@@ -21,7 +22,7 @@
 | 用神、原神、忌神、仇神 | [`READING-NOTES.md`](research/sources/READING-NOTES.md) 节 1–2 | 目标锚定、关系角色检索 | 已试；MuSiQue 负结果；中文输入无标题，不可检验 |
 | 旺衰、月建日辰 | 同上 节 3 | 条件化证据权重、时间/状态敏感记忆 | 未试 |
 | 用神两现的取舍 | 同上 节 4 | 多候选消歧、时机依赖 | 试点里只做了 BM25 并列打破，远不忠实 |
-| 动爻/之变 | 同上 节 5 | 最小依赖更新、选择性传播 | 已试（符号 KG）：H4 支持；未做 LLM/Agent |
+| 动爻/之变 | 同上 节 5 | 最小依赖更新、选择性传播 | 已试（符号 KG）：MQuAKE-CF-3k H4 支持；MQuAKE-T H8 复现；未做 LLM/Agent |
 | 旬空/出空/填实 | 同上 节 6 | 挂起待重验的记忆/缓存状态 | 已试（StaleBench 符号版本缓存 H5 支持；FinCacheServe 合成缓存 H6 负、H7 支持）；未做 LLM/Agent/真实工具 |
 | 飞伏神 | 同上 节 7 | 目标缺失时回退规范母表/schema | 未试 |
 
@@ -48,9 +49,10 @@ research/
   pilot-yongshen/                   # MuSiQue 预注册、代码、冻结结果（负）
   pilot-yongshen-zh/                # T2Retrieval 预注册、修订、代码、结果（不可检验）
   pilot-dongyao/                    # MQuAKE 符号知识图上的选择性传播预注册、代码、结果（H4 支持）
+  pilot-dongyao-t/                  # MQuAKE-T 时序更新图上的选择性传播复现（H8 支持）
   pilot-xunkong/                    # StaleBench 年份作用域版本缓存预注册、代码、结果（H5 支持）
   pilot-xunkong-tool/               # FinCacheServe 可变财报答案缓存预注册、代码、结果（H6 负；H7 支持）
-tests/                              # 22 个行为/指标/结果回归测试
+tests/                              # 24 个行为/指标/结果回归测试
 ```
 
 ## 快速验证
@@ -58,7 +60,7 @@ tests/                              # 22 个行为/指标/结果回归测试
 要求 Node.js 20+。根目录：
 
 ```bash
-npm test        # 22 个确定性检索/图/指标/结果回归测试
+npm test        # 24 个确定性检索/图/指标/结果回归测试
 npm run verify  # 从 per-question 证据复算两套结果；应输出 ok=true
 ```
 

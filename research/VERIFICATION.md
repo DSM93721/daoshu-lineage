@@ -54,3 +54,14 @@
 - 口径修正：`dependency_stale` 代码定义为 version OR evidence OR tool fingerprint 任一过期；H7 复核分解 version-stale 5,700、evidence-stale 5,641、tool-stale 0，不能写成“只看版本”。若沿用外部 zero-dependency-stale 门槛，H7 处理臂不满足。`lookup_ms` 是每 seed 累计值；换算为 H7 baseline 0.0272 ms/请求、处理 0.0443 ms/请求（详见 `pilot-xunkong-tool/AMENDMENT-01.md`）。
 - 反作弊：源码审查确认策略 lookup 不读 `e.answer`/`fresh`，只读 ctx/corpus/index 与条目版本/指纹/qvec；风险重验覆盖 `doc_versions` 全量 `#risk`；使用工作负载现成指纹，无额外模型调用。
 - 最终工作树测试：`node --test tests/english.test.mjs tests/chinese.test.mjs tests/dongyao.test.mjs tests/xunkong.test.mjs tests/xunkong-tool.test.mjs` → **22/22 pass**；两个旧 verify 仍为 24/24、32/32。
+
+## H8 MQuAKE-T 选择性传播复核（2026-12-27）
+
+- 复核者：独立 fresh 子代理 `verify-dongyao-t`，只收到 `pilot-dongyao-t/VERIFICATION-PACKET.md` 与原始证据，不继承主代理结论；只读检查，未修改工作区文件。它独立核对 SHA/字节、case 424 冲突与排除、路径集合、逐批全量重算、Q1–Q4、重叠与策略输入。
+- 数据：8,889,248 B / SHA-256 `58500a1d…aff59f2`；原 1,868 case、orig 1,918、new 1,919，唯一冲突 `Q65|P6` 在 case 424；排除后 1,867 case、1,917 初始事实、1,918 new、0 冲突；95 唯一 edit、101 delta、1,771 no-op；3,160 条路径（2,266/718/176）。
+- Q1/Q2：独立内存重算全部 3,160×1,867=5,899,720 检查点，S vs B1 不一致 **0**；S 重算 5,916、查表 13,985，B1 5,899,720、13,589,242；比例 0.100276%/0.102912% 均≤5%。Q3：最终空 182，stale 2,635（83.386%）、local-only 2,622（82.975%）。Q4：B4 21 次不一致、21 个检查点（case 1848–1868 各 1 次）。次要 1,867 问题路径 0 不一致。
+- 重叠：与 CF-3k 问题交集 10（T 5,601 问），三元组交集 239（T 1,917 三元组）；是跨 dataset/track 复现，不是完全独立域。
+- 反作弊：源码只读 `orig.triples`/`orig.new_triples`/`case_id`，未访问 `answer`/`new_answer`/`answer_extended`/`questions`。
+- 复核发现并修复：`mismatch_checkpoints` 原用累计 mismatch 判断而非本批增量；本数据首失配在 case 1848、末 21 批每批各 1 次，故原 21 恰好相同，但实现已改为每批增量并重跑，H8 的 21/0 数值不变。脚本默认数据路径为 CF-3k，T 必须显式传参（README 已写）。
+- UNVERIFIED：预注册所引 GitHub commit `fb43dad…` 与本地远程对应未联网复核；8.286 s/6.410 s 精确耗时未重测（存储值 8285.9966/6409.5595 ms）。
+- 最终工作树测试：`node --test tests/english.test.mjs tests/chinese.test.mjs tests/dongyao.test.mjs tests/dongyao-t.test.mjs tests/xunkong.test.mjs tests/xunkong-tool.test.mjs` → **24/24 pass**；两个旧 verify 仍为 24/24、32/32。
