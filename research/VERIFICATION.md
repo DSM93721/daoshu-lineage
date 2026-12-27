@@ -65,3 +65,13 @@
 - 复核发现并修复：`mismatch_checkpoints` 原用累计 mismatch 判断而非本批增量；本数据首失配在 case 1848、末 21 批每批各 1 次，故原 21 恰好相同，但实现已改为每批增量并重跑，H8 的 21/0 数值不变。脚本默认数据路径为 CF-3k，T 必须显式传参（README 已写）。
 - UNVERIFIED：预注册所引 GitHub commit `fb43dad…` 与本地远程对应未联网复核；8.286 s/6.410 s 精确耗时未重测（存储值 8285.9966/6409.5595 ms）。
 - 最终工作树测试：`node --test tests/english.test.mjs tests/chinese.test.mjs tests/dongyao.test.mjs tests/dongyao-t.test.mjs tests/xunkong.test.mjs tests/xunkong-tool.test.mjs` → **24/24 pass**；两个旧 verify 仍为 24/24、32/32。
+
+## H-CF 转向与 GuanBian v0 复核（2026-12-27）
+
+- 复核者：三轮独立 fresh 子代理 `verify-changefield`、`verify-changefield-2`、`verify-changefield-3`，只读检查，未修改工作区文件。第一/第二轮发现的问题已修并第三轮复验。
+- 第一轮发现并修复：原文 `zengshan-07:33` 说“变出之爻六亲仍照正卦推”，初稿写成“关系随新卦重算”；用神/六亲标签被过度表述；“结论总是与将来时间相接”过度外推；11/13 条把 H-CF 读法误标 `text-supported`；cf-010/cf-011 引文不完整；HYPOTHESIS 缺强弱版本；README 有编码残留；工具文档的 quote 校验说明过时。
+- 第二轮发现并修复：`zengshan-32:3` 的“靜”字、`zengshan-28:68` 行号注记、LEXICON 六亲行仍写“重算”、冲合扶制引文不贴切、用神定义未锚到 `zengshan-08:3-7`/`bushen-01:3-6`。
+- 第三轮结论：H-CF 未检验性、强弱版本、否证条件、引文行号/语义、LEXICON 13 条、validator 13 行 0 errors、工具与 SOPLoop 隔离且未安装、根 README/LAB/TRANSFER-MAP 定位、测试 **26/26**、旧 verify **24/24+32/32** 均 VERIFIED；无新返工反例。
+- 统计：lexicon-v0.jsonl 13 条为 **12 hypothesis-lens + 1 contested（cf-007）+ 0 text-supported**；validator 只做结构/枚举/源文件行范围/归一化 quote 命中，不验证语义或断章取义。第三轮指出 26:11 引文仅做标点规范化、未改实词。
+- UNVERIFIED：由于 `dsh-superop` 与当前 profile 无 git 基线，复核者只能确认“没有 guanbian 相关内容/安装项”，无法独立证明“从未修改”；本次操作未改 SOPLoop 文件，但该绝对声明不写入已验证结论。
+- H-CF 仍无经验支持证据；本次复核只确认“课题/文本重读/工具 v0 被如实标为待检验且引文可回查”，不确认假说为真。

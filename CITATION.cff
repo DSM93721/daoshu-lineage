@@ -1,16 +1,17 @@
 cff-version: 1.2.0
 message: "If you use this repository, cite it as below."
-title: "中国术数 → AI/Agent：可证伪转移研究"
+title: "中国术数研究：变化场假说与历史转移试点"
 type: software
 authors:
   - family-names: "DSM93721"
 repository-code: "https://github.com/DSM93721/daoshu-lineage"
 url: "https://github.com/DSM93721/daoshu-lineage"
 license: MIT
-version: 1.0.0
+version: 1.1.0
 date-released: 2026-12-27
 abstract: >-
-  Primary-source reading of Chinese Shushu operational structures and two
-  preregistered retrieval pilots. The first pilot is negative; the Chinese
-  pilot's title-anchor hypothesis is not testable because the public corpus
-  has no non-empty titles. No AI/Agent performance gain is claimed.
+  Current line: an unverified change-field hypothesis (H-CF) re-reading
+  Chinese Shushu vocabulary as time-indexed possibility fields, transition
+  operators, triggers and timing. Historical line: preregistered retrieval,
+  cache and symbolic-maintenance pilots, including negative and synthetic
+  results. No predictive validity and no AI/Agent performance gain are claimed.

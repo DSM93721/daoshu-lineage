@@ -2,7 +2,9 @@
 
 ## 目标
 
-把 `DSM93721/daoshu-lineage` 重做成一条可核验的研究线：从中文术数原典抽出可证伪的 Agent 机制，至少在公开数据上完成一个预注册试点，并公开原文、代码、结果与失败/不可检验边界；没有证据就不声称性能提升。
+**当前主线（2026-12-27 转向，未检验）**：以“变化场假说”（H-CF）重读中国术数原典与词汇结构——用神/原忌仇、旺衰/日月、动变、旬空、出空/填实/冲起、两现、飞伏、应期是否应读成时间索引的可能性场、迁移算子与触发，而不是静态对象/快照。先做文本—程序—形式化对照；不先追求预测有效性，也不把旧 M1–M4 的符号/合成结果当新线证据。工具 **观变（GuanBian）** 独立于 SOPLoop，见 `tools/guanbian/`（当前只有 schema/提示词/校验器）。
+
+**旧线目标（已暂停，保留为历史）**：从中文术数原典抽出可证伪的 Agent 机制，至少在公开数据上完成一个预注册试点，并公开原文、代码、结果与失败/不可检验边界；没有证据就不声称性能提升。
 
 ## 循环
 
@@ -19,6 +21,7 @@
 | 9 | 发布 M3b 并匿名回读 | main 更新；97/97 blob；匿名 raw README/LAB/试点 README/预注册/evaluation/decision 匹配；Pages 仍 404 | ≤5 min | **VERIFIED** | commit `05325b1649eeebf46f7c455aec21593dd5af0b09`（parent `e496d2466ee2…`），changed 6 / added 13 / deleted 0；remote blob 97/97；raw 6/6 match；public true；privacy hits 0；独立复核 `verify-xunkong-tool` H6/H7 与反作弊 VERIFIED | 交付；测试 22/22、旧 verify 24/24+32/32；下一轮真实工具/API/静默漂移 |
 | 10 | H8：H4 选择性传播在 MQuAKE-T 时序更新图复现——只重算依赖闭包仍应与全量重建 0 不一致且重算/查表 ≤5% | MQuAKE-T 排除冲突 case 424 后 1,867 case、1,917 初始事实、1,918 new、0 冲突、95 edit、101 delta、1,771 no-op；初始图 3,160 条长度 2–4 路径、1,867 批；Q1 0 不一致、Q2 ≤5%、Q3 stale/local-only 最终错误>0、Q4 负依赖诊断>0 | Node 单机；耗时 8.286 s | **H8 支持**：3,160×1,867 全部 0 不一致；S 5,916 重算/13,985 查表 vs B1 5,899,720/13,589,242（0.100276%/0.102912%）；最终 stale 83.386%、local-only 82.975%；B4 21 次不一致/21 检查点；次要 1,867 问题路径 0 不一致、0.107% | `research/pilot-dongyao-t/{PREREGISTRATION.md,README.md,scripts/run.mjs,scripts/final-check.mjs,scripts/decide.mjs,results/*}`；与 CF-3k 重叠 10 问题/239 三元组 | 独立复核并发布；下一轮真实 LLM/Agent 依赖图；不外推为完全独立域 |
 | 11 | 发布 H8 并做匿名回读 | main 更新；108/108 blob；匿名 raw README/LAB/试点 README/预注册/evaluation/decision 匹配；Pages 仍 404 | ≤5 min | **VERIFIED** | commit `38d8d7bfc6de9063ff7403c63fb556dc73ac6737`（parent `8b5520ca…`），changed 6 / added 11 / deleted 0；remote blob 108/108；raw 6/6 match；public true；privacy hits 0；独立复核 `verify-dongyao-t` 全项 VERIFIED（checkpoint 计数实现已修） | 交付；测试 24/24、旧 verify 24/24+32/32；下一轮真实 LLM/Agent 依赖图 |
+| 12 | H-CF 转向：中国术数是否用时间索引的可能性场/迁移来观察变化，而非静态对象预测？ | 只提出假说与可失败研究计划；先做 13 条词表校验、关键词双标注一致性、静态 vs 变化场矛盾清单、单案例重放；无经验支持前不得写成结论 | 文本/工具 v0；不跑新基准 | **PROPOSED（未检验）**：新增 `research/change-field/` 假说/重读/词表/计划/工具设计；`tools/guanbian` 独立于 SOPLoop；13 条标注通过校验；测试 26/26；尚无支持 H-CF 的证据 | `research/change-field/{HYPOTHESIS.md,READING-NOTES-REVISIT.md,LEXICON.md,lexicon-v0.jsonl,RESEARCH-PLAN.md,TOOL-GUANBIAN.md}`；`tools/guanbian/*`；`tests/guanbian.test.mjs` | 独立复核文本/引文与工具边界并发布；下一步双标注与矛盾清单 |
 
 ## 经验
 
@@ -34,3 +37,5 @@
 - **重验必须覆盖未检索到的依赖**（2026-12-27，M3b）：H6 在 seeds 1–4 上因 `risk_change` 只比较检索证据、漏掉上一季度风险章，出现 33 个错误答案；H6 判负。修复后 H7 在新 seeds 5–8 上 wrong=0。预注册后失败要先保留负结果，再改依赖闭包、换新 seeds 复核。
 - **dep_stale 与答案级 wrong 必须分开报**（2026-12-27，M3b）：H7 处理臂 wrong=0 但 `dep_stale=5,700`（外部定义 version/evidence/tool 任一过期；复核分解 version 5,700、evidence 5,641、tool 0）；若沿用外部 zero-dep-stale 门槛则不满足。不要把“内容重验通过”写成“版本一致”。
 - **同仓库不同 track 不是跨域泛化**（2026-12-27，H8）：MQuAKE-T 与 CF-3k 有 10 个相同问题、239 个相同三元组；MQuAKE-T 还须排除 1 个 `new_triples` 冲突 case 424。复现结果可写“跨 dataset/track”，不能写“新域/新生成器”或“普遍泛化”。
+- **静态可测性会改变研究对象**（2026-12-27，转向）：旧线为了算分，把用神/动变/旬空抽成检索、缓存、图维护；这些结果只回答窄操作化，不能回答“术数如何观测变化”。新线 H-CF 明确把这个缺口作为课题，避免再用快照代表流动对象。
+- **“概率场”必须能被否证**（2026-12-27，H-CF）：先把 H-CF 写成“静态模型解释不足、原文需要关系/条件/迁移/时间”的弱版本；若静态模型解释同样多条款，就降级为再表述。不能把现代概率/高维词当证据，也不能把“概率场”写成所有结果都可能的免责声明。

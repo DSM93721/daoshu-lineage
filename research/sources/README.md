@@ -1,6 +1,6 @@
 # 文献底本与来源
 
-本目录保存第一批用于“术数操作结构 → Agent 机制”研究的原典文本。阅读结论见 [`READING-NOTES.md`](READING-NOTES.md)，逐文件的 URL、钉住的提交与 SHA-256 见 [`source-manifest.json`](source-manifest.json)。
+本目录保存原典文本，服务于两条线：当前“变化场假说”重读，以及历史“术数操作结构 → Agent 机制”试点。阅读结论见 [`READING-NOTES.md`](READING-NOTES.md) 与 [`../change-field/READING-NOTES-REVISIT.md`](../change-field/READING-NOTES-REVISIT.md)，逐文件的 URL、钉住的提交与 SHA-256 见 [`source-manifest.json`](source-manifest.json)。
 
 ## 收录范围
 
@@ -16,7 +16,7 @@
 2. 全文交叉核对文件来自 [garychowcmu/daizhigev20](https://github.com/garychowcmu/daizhigev20)，固定提交 `4a6d6f2088825f132521d848c2ea86cf9c9a7620`，为公版古籍电子文本。
 3. 这些是**现代录文/整理本**，不是影印善本，也不构成校勘定本。引用只针对结构和两书互证的段落，未做逐字异文定论。
 4. 所有外源文本保留其原许可；本仓库原始研究文字采用 CC BY 4.0（见根目录 `LICENSE-CONTENT.md`），代码采用 MIT（见 `LICENSE`）。再分发原典时请保留来源、版本和许可说明。
-5. 不把原典的占断语句当成科学命题；只把“步骤、条件、角色关系”抽出为可证伪的工程假设，见 [`../TRANSFER-MAP.md`](../TRANSFER-MAP.md)。
+5. 不把原典的占断语句当成科学命题；新线只把它们作为“变化如何被表述”的文本对象，旧线只把“步骤、条件、角色关系”抽出为可证伪的工程假设。见 [`../change-field/HYPOTHESIS.md`](../change-field/HYPOTHESIS.md) 与 [`../TRANSFER-MAP.md`](../TRANSFER-MAP.md)。
 
 ## 为什么不用网页快照而落文件
 

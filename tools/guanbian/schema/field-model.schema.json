@@ -1,0 +1,95 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/guanbian/field-model.schema.json",
+  "title": "GuanBian time-indexed change-field model v0",
+  "type": "object",
+  "required": ["id", "question", "time_index", "states", "fields", "transitions", "triggers", "observations", "evidence"],
+  "properties": {
+    "id": { "type": "string", "minLength": 1 },
+    "question": { "type": "string", "minLength": 1 },
+    "time_index": { "type": "string", "minLength": 1 },
+    "states": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "label", "source"],
+        "properties": {
+          "id": { "type": "string" },
+          "label": { "type": "string" },
+          "source": { "type": "string" },
+          "description": { "type": "string" }
+        }
+      }
+    },
+    "fields": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "scope", "condition"],
+        "properties": {
+          "id": { "type": "string" },
+          "scope": { "type": "string" },
+          "condition": { "type": "string" },
+          "source": { "type": "string" }
+        }
+      }
+    },
+    "transitions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "from", "to", "operator", "source"],
+        "properties": {
+          "id": { "type": "string" },
+          "from": { "type": "string" },
+          "to": { "type": "string" },
+          "operator": { "type": "string" },
+          "source": { "type": "string" }
+        }
+      }
+    },
+    "triggers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "state", "condition", "source"],
+        "properties": {
+          "id": { "type": "string" },
+          "state": { "type": "string" },
+          "condition": { "type": "string" },
+          "source": { "type": "string" }
+        }
+      }
+    },
+    "observations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "label", "time", "source"],
+        "properties": {
+          "id": { "type": "string" },
+          "label": { "type": "string" },
+          "time": { "type": "string" },
+          "source": { "type": "string" }
+        }
+      }
+    },
+    "evidence": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["file", "line_start", "quote"],
+        "properties": {
+          "file": { "type": "string" },
+          "line_start": { "type": "integer", "minimum": 1 },
+          "line_end": { "type": "integer", "minimum": 1 },
+          "quote": { "type": "string" }
+        }
+      }
+    },
+    "alternatives": { "type": "array", "items": { "type": "string" } },
+    "falsifiers": { "type": "array", "items": { "type": "string" } }
+  },
+  "additionalProperties": false
+}

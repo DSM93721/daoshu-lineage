@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/guanbian/annotation.schema.json",
+  "title": "GuanBian term annotation v0",
+  "type": "object",
+  "required": [
+    "id",
+    "term",
+    "source",
+    "quote",
+    "roles",
+    "static_reading",
+    "change_field_reading",
+    "confidence",
+    "status"
+  ],
+  "properties": {
+    "id": { "type": "string", "minLength": 1 },
+    "term": { "type": "string", "minLength": 1 },
+    "source": {
+      "type": "object",
+      "required": ["file", "line_start"],
+      "properties": {
+        "file": { "type": "string", "minLength": 1 },
+        "line_start": { "type": "integer", "minimum": 1 },
+        "line_end": { "type": "integer", "minimum": 1 }
+      },
+      "additionalProperties": false
+    },
+    "quote": { "type": "string", "minLength": 1 },
+    "roles": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "enum": [
+          "focal",
+          "field",
+          "operator",
+          "trigger",
+          "outcome",
+          "state",
+          "relation",
+          "time",
+          "candidate",
+          "unobserved"
+        ]
+      }
+    },
+    "static_reading": { "type": "string", "minLength": 1 },
+    "change_field_reading": { "type": "string", "minLength": 1 },
+    "dependencies": { "type": "array", "items": { "type": "string" } },
+    "temporal_scope": { "type": "string" },
+    "confidence": { "enum": ["hypothesis-lens", "text-supported", "contested"] },
+    "status": { "enum": ["proposed", "under-review", "retired"] },
+    "alternatives": { "type": "array", "items": { "type": "string" } }
+  },
+  "additionalProperties": false
+}
