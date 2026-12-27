@@ -1,0 +1,67 @@
+{
+  "frozen_at": "2026-12-27T11:13:31.344Z",
+  "splits": {
+    "rule": "parseInt(sha256(id).slice(0,8),16) % 8 === 0 → calibration; otherwise test",
+    "calibration_n": 316,
+    "test_n": 2101
+  },
+  "selected": {
+    "B1": {
+      "titleWeight": 3,
+      "k1": 1.5,
+      "b": 0.5
+    },
+    "B2": {
+      "alpha": 0.65,
+      "feedbackDocs": 3
+    },
+    "B3": {
+      "lambda": 0.35,
+      "restartAlpha": 0.7,
+      "anchorTop": 1,
+      "anchored": false
+    },
+    "B4": {
+      "lambda": 0.35,
+      "restartAlpha": 0.7,
+      "anchorTop": 3,
+      "anchored": true
+    }
+  },
+  "calibration_best_baseline": "B2",
+  "calibration_scores": {
+    "B1": {
+      "n": 316,
+      "support_recall@5": 0.5722573839662447,
+      "all_support@5": 0.20569620253164558,
+      "support_recall@10": 0.6930379746835433,
+      "all_support@10": 0.370253164556962,
+      "support_mrr": 0.42554116130778835
+    },
+    "B2": {
+      "n": 316,
+      "support_recall@5": 0.6044303797468352,
+      "all_support@5": 0.28164556962025317,
+      "support_recall@10": 0.7705696202531642,
+      "all_support@10": 0.5284810126582279,
+      "support_mrr": 0.43428074957493457
+    },
+    "B3": {
+      "n": 316,
+      "support_recall@5": 0.5780590717299577,
+      "all_support@5": 0.20569620253164558,
+      "support_recall@10": 0.699367088607594,
+      "all_support@10": 0.37658227848101267,
+      "support_mrr": 0.4298256010247339
+    },
+    "B4": {
+      "n": 316,
+      "support_recall@5": 0.595200421940928,
+      "all_support@5": 0.22784810126582278,
+      "support_recall@10": 0.7051687763713071,
+      "all_support@10": 0.37658227848101267,
+      "support_mrr": 0.4378850552884039
+    }
+  },
+  "note": "Test split has not been evaluated when this file is written."
+}

@@ -1,0 +1,13 @@
+{
+  "corpus_rows": 118605,
+  "query_rows": 22812,
+  "qrel_rows": 118932,
+  "valid_queries": 22812,
+  "sample_n": 3000,
+  "calibration_n": 592,
+  "test_n": 2408,
+  "pool_top_k": 20,
+  "pool_recall20_micro": 0.6740555127216654,
+  "pool_recall20_macro": 0.6844848605564654,
+  "note": "Candidate pool generated only by full-corpus FTS5 bigram BM25; qrels never used in ranking."
+}

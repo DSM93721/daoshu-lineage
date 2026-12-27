@@ -1,0 +1,11 @@
+{
+  "name": "shushu-agent-research",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Primary-source Chinese Shushu research and falsifiable AI/Agent retrieval pilots",
+  "scripts": {
+    "test": "node --test tests/english.test.mjs tests/chinese.test.mjs",
+    "verify": "node research/pilot-yongshen/scripts/verify.mjs && node research/pilot-yongshen-zh/scripts/verify.mjs"
+  }
+}

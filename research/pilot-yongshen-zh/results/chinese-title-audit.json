@@ -1,0 +1,6 @@
+{
+  "corpus_rows": 118605,
+  "nonempty_title_rows": 0,
+  "empty_title_rows": 118605,
+  "interpretation": "The MTEB T2Retrieval corpus has no non-empty title fields. The preregistered title-substring/title-coverage anchor selector therefore cannot fire; anchored arms degenerate to their base arms."
+}

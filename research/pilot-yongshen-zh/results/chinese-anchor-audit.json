@@ -1,0 +1,23 @@
+{
+  "splits": {
+    "calibration": {
+      "n": 592,
+      "with_anchors": 0,
+      "anchors": 0,
+      "nonempty_titles_in_pool": 0
+    },
+    "test": {
+      "n": 2408,
+      "with_anchors": 0,
+      "anchors": 0,
+      "nonempty_titles_in_pool": 0
+    }
+  },
+  "total": {
+    "n": 3000,
+    "with_anchors": 0,
+    "anchors": 0,
+    "nonempty_titles_in_pool": 0
+  },
+  "conclusion": "The title-anchor gate never fired; B4 equals B1 and B5 equals B2 by construction, so the anchor hypothesis was not testable on this corpus."
+}

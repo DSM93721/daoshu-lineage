@@ -1,0 +1,9 @@
+# Downloaded benchmarks / derived indexes are reproducible from scripts and hashes.
+**/data/
+**/*.parquet
+**/*.sqlite
+**/*.sqlite-*
+**/chinese-candidates.jsonl
+node_modules/
+.DS_Store
+Thumbs.db

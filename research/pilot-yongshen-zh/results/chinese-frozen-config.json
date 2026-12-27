@@ -1,0 +1,89 @@
+{
+  "frozen_at": "2026-12-27T11:51:49.783Z",
+  "protocol": "T2Retrieval Chinese within-top-20 reranking; calibration split selected by split field in chinese-candidates.jsonl",
+  "selected": {
+    "B1": {
+      "titleWeight": 2,
+      "k1": 1.5,
+      "b": 0.75
+    },
+    "B2": {
+      "alpha": 0.5,
+      "feedbackDocs": 3
+    },
+    "B3": {
+      "layered": {
+        "useRm3": false,
+        "anchored": false,
+        "lambda": 0.35,
+        "restartAlpha": 0.5,
+        "anchorTop": 1
+      }
+    },
+    "B4": {
+      "layered": {
+        "useRm3": false,
+        "anchored": true,
+        "lambda": 0.1,
+        "restartAlpha": 0.7,
+        "anchorTop": 2
+      }
+    },
+    "B5": {
+      "layered": {
+        "useRm3": true,
+        "anchored": true,
+        "lambda": 0.1,
+        "restartAlpha": 0.7,
+        "anchorTop": 2
+      },
+      "rm3": {
+        "alpha": 0.5,
+        "feedbackDocs": 3
+      }
+    }
+  },
+  "calibration_scores": {
+    "B1": {
+      "n": 592,
+      "support_recall@5": 0.4567472554964565,
+      "ndcg@5": 0.5423805852539989,
+      "support_recall@10": 0.5775171083575013,
+      "ndcg@10": 0.5592178337573774,
+      "relative_recall@5": 0.5906463234588234
+    },
+    "B2": {
+      "n": 592,
+      "support_recall@5": 0.4727350650504425,
+      "ndcg@5": 0.5576689009017856,
+      "support_recall@10": 0.589061377714271,
+      "ndcg@10": 0.5692858441380722,
+      "relative_recall@5": 0.6099076083451082
+    },
+    "B3": {
+      "n": 592,
+      "support_recall@5": 0.45819635069555165,
+      "ndcg@5": 0.5449925421252967,
+      "support_recall@10": 0.5742534636876064,
+      "ndcg@10": 0.5584655115851593,
+      "relative_recall@5": 0.5917094401469402
+    },
+    "B4": {
+      "n": 592,
+      "support_recall@5": 0.4567472554964565,
+      "ndcg@5": 0.5423805852539989,
+      "support_recall@10": 0.5775171083575013,
+      "ndcg@10": 0.5592178337573774,
+      "relative_recall@5": 0.5906463234588234
+    },
+    "B5": {
+      "n": 592,
+      "support_recall@5": 0.4727350650504425,
+      "ndcg@5": 0.5576689009017856,
+      "support_recall@10": 0.589061377714271,
+      "ndcg@10": 0.5692858441380722,
+      "relative_recall@5": 0.6099076083451082
+    }
+  },
+  "note": "Test split not evaluated when this file is written. B5 reuses B2 RM3 and B4 graph parameters, as preregistered."
+}

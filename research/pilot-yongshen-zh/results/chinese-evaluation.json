@@ -1,0 +1,94 @@
+{
+  "evaluated_at": "2026-12-27T12:16:45.885Z",
+  "n_test": 2408,
+  "pool_recall20_mean": 0.687189558823121,
+  "summary": {
+    "B1": {
+      "n": 2408,
+      "id": null,
+      "support_recall@5": 0.46836487387443837,
+      "ndcg@5": 0.5595518518296821,
+      "support_recall@10": 0.5971140190463298,
+      "ndcg@10": 0.5772002228948478,
+      "relative_recall@5": 0.6198262365877663
+    },
+    "B2": {
+      "n": 2408,
+      "id": null,
+      "support_recall@5": 0.4797942209358086,
+      "ndcg@5": 0.5697785181315147,
+      "support_recall@10": 0.606840246170507,
+      "ndcg@10": 0.5845028877586743,
+      "relative_recall@5": 0.6356658828761618
+    },
+    "B3": {
+      "n": 2408,
+      "id": null,
+      "support_recall@5": 0.46738128681734675,
+      "ndcg@5": 0.5609481415761643,
+      "support_recall@10": 0.5941906719685711,
+      "ndcg@10": 0.5768998865661928,
+      "relative_recall@5": 0.6194524974162695
+    },
+    "B4": {
+      "n": 2408,
+      "id": null,
+      "support_recall@5": 0.46836487387443837,
+      "ndcg@5": 0.5595518518296821,
+      "support_recall@10": 0.5971140190463298,
+      "ndcg@10": 0.5772002228948478,
+      "relative_recall@5": 0.6198262365877663
+    },
+    "B5": {
+      "n": 2408,
+      "id": null,
+      "support_recall@5": 0.4797942209358086,
+      "ndcg@5": 0.5697785181315147,
+      "support_recall@10": 0.606840246170507,
+      "ndcg@10": 0.5845028877586743,
+      "relative_recall@5": 0.6356658828761618
+    }
+  },
+  "comparison_B5_minus_B2": {
+    "support_recall@5": {
+      "mean_delta": 0,
+      "ci95": [
+        0,
+        0
+      ]
+    },
+    "ndcg@10": {
+      "mean_delta": 0,
+      "ci95": [
+        0,
+        0
+      ]
+    },
+    "paired_wins_ties_losses": {
+      "win": 0,
+      "loss": 0,
+      "tie": 2408
+    },
+    "bootstrap": {
+      "B": 10000,
+      "seed": 20261227,
+      "resampling": "paired query-level bootstrap"
+    }
+  },
+  "secondary_B4_minus_B3": {
+    "support_recall@5": {
+      "mean_delta": 0.000983587057092041,
+      "ci95": [
+        -0.0013610805492034728,
+        0.003336161807922604
+      ]
+    }
+  },
+  "criterion": {
+    "min_recall_gain": 0.02,
+    "ci95_lower_gt_zero": true,
+    "max_ndcg10_drop": -0.01,
+    "passed": false
+  },
+  "caveat": "Chinese web passage retrieval, within top-20 candidate pool only, binary qrels; not multi-hop or ancient-text retrieval."
+}
