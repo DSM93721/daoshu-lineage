@@ -5,7 +5,7 @@
   "type": "module",
   "description": "Primary-source Chinese Shushu research and falsifiable AI/Agent retrieval pilots",
   "scripts": {
-    "test": "node --test tests/english.test.mjs tests/chinese.test.mjs tests/dongyao.test.mjs tests/dongyao-t.test.mjs tests/xunkong.test.mjs tests/xunkong-tool.test.mjs tests/guanbian.test.mjs tests/guanbian-field-model.test.mjs tests/guanbian-agreement.test.mjs tests/guanbian-trajectory.test.mjs tests/self-goal-yaoci.test.mjs",
+    "test": "node --test tests/english.test.mjs tests/chinese.test.mjs tests/dongyao.test.mjs tests/dongyao-t.test.mjs tests/xunkong.test.mjs tests/xunkong-tool.test.mjs tests/guanbian.test.mjs tests/guanbian-field-model.test.mjs tests/guanbian-agreement.test.mjs tests/guanbian-trajectory.test.mjs tests/self-goal-yaoci.test.mjs tests/self-generated-yaoci.test.mjs",
     "verify": "node research/pilot-yongshen/scripts/verify.mjs && node research/pilot-yongshen-zh/scripts/verify.mjs"
   }
 }

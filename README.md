@@ -13,9 +13,18 @@
 - 文本层读法：萃卦六爻均有“无咎”，但其中三条含乱/嗟/涕洟，上六以“涕洟，无咎”收束；在这一文本里，“不自由”更像受条件约束而有转折，而不是毫无行动余地。“说不尽”暂不作为可计数命题。
 - 目录：[`research/self-goal-yaoci/`](research/self-goal-yaoci/README.md)。原文、版本差异、逐行 SHA-256、断言与检查结果全部保留；**这不是历史应验、预测有效性或 H-CF 证据**。
 
+### 2026-12-28 继续推进：不再解释既有爻辞，自己生成六爻、自己写爻辞
+
+用户随后纠正：不能只解释既有《周易》爻辞；要由模型自己生成爻，再自己写爻辞、自己解释、自己写断言。新实践：
+
+- 固定种子 `self-goal-yaoci-gen-2026-12-28-v1` 经 SHA-256 取前 18 币位，三币一爻，生成 **7、7、8、8、8、9**（初九、九二、六三、六四、六五、上九）；只有上九为老阳变爻。
+- 模型为这六爻新写“**自推卦01·行势**”的卦辞、六条爻辞、之卦“归势”与变后上六爻辞，再写自解释与 8 条断言。
+- 结果：**8/8 程序/文本检查支持**（币位复现、标签/值一致、唯一变爻、每条含行动词与约束词、与既有对照爻辞不照抄、控制种子不同、解释覆盖六爻）。这是自生成文本的自洽检查，不是预测或历史应验。
+- 目录：[`research/self-generated-yaoci/`](research/self-generated-yaoci/README.md)。逐位生成记录、自写爻辞、解释与检查结果全部保留；上一轮解释既有文本的实践降为前一阶段，不改写。
+
 旧线（M1–M4）是把原典操作转成可在公开基准上复现的检索/缓存/图维护机制；结果保留为历史，但已暂停作为当前研究目标。原文、预注册、代码、结果、失败与独立复核仍全部留痕。本仓库**不是**术数预测产品，也不把占断吉凶当现代科学事实。
 
-## 当前主线（2026-12-27 转向，2026-12-28 增加自设目标实践）
+## 当前主线（2026-12-27 转向，2026-12-28 增加自设目标与自生成爻辞实践）
 
 - [`research/change-field/`](research/change-field/README.md)：H-CF 的假说、重读、词表、研究计划与边界。
 - [`research/change-field/HYPOTHESIS.md`](research/change-field/HYPOTHESIS.md)：为什么旧线的静态快照压扁了对象；H-CF 的强弱版本、可检验后果与否证条件。
@@ -28,6 +37,7 @@
 - [`research/change-field/DYNAMICS-CHARTER.md`](research/change-field/DYNAMICS-CHARTER.md) 与 [`SECOND-ORDER-OPERATORS.md`](research/change-field/SECOND-ORDER-OPERATORS.md)：二阶变化主线与 11 条带原文行号的算子。
 - [`tools/guanbian/`](tools/guanbian/README.md)：与 SOPLoop 分开的独立工具 **观变（GuanBian）**；当前有提示词、schema、标注/抽样/一致性脚本与场模型语义校验器，未安装、无效果声明。
 - [`research/self-goal-yaoci/`](research/self-goal-yaoci/README.md)：2026-12-28 自设目标实践——从推背图第60象的“萃”卦整理爻辞、写断言、保留逐行证据。
+- [`research/self-generated-yaoci/`](research/self-generated-yaoci/README.md)：2026-12-28 自生成实践——按种子生成六爻，模型自己写卦辞/爻辞、解释与断言；8/8 程序/文本检查支持，不是预测。
 
 **现在没有支持 H-CF 的经验证据，也没有 AI/Agent 性能提升声明。** 第一轮只得到码本可重复性与文本结构分析；`field` 次角色并不稳定，“概率场/迁移”仍只是工作性假说。这页提出的是研究课题和可失败的研究路线，不是结论。
 

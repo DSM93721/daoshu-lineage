@@ -1,0 +1,281 @@
+{
+  "schema": "daoshu.self-generated-yaoci/v1",
+  "generatedAt": "2026-12-28T00:51:54.302Z",
+  "algorithm": "SHA-256 first 18 bytes, LSB; per line 3 coin bits; coin 2/3; 6/7/8/9 line values",
+  "controlNote": "v2 is a control seed only",
+  "cases": [
+    {
+      "id": "v1",
+      "seed": "self-goal-yaoci-gen-2026-12-28-v1",
+      "sha256": "9a8265686093f7378a9318c7a8e1d9d15f2f8c46789416dc8e2cccc35d16b98e",
+      "bits": "001001110101011111",
+      "lines": [
+        {
+          "position": 1,
+          "coinBits": [
+            0,
+            0,
+            1
+          ],
+          "coins": [
+            2,
+            2,
+            3
+          ],
+          "value": 7,
+          "type": "少阳",
+          "yinYang": "阳",
+          "changing": false,
+          "label": "初九"
+        },
+        {
+          "position": 2,
+          "coinBits": [
+            0,
+            0,
+            1
+          ],
+          "coins": [
+            2,
+            2,
+            3
+          ],
+          "value": 7,
+          "type": "少阳",
+          "yinYang": "阳",
+          "changing": false,
+          "label": "九二"
+        },
+        {
+          "position": 3,
+          "coinBits": [
+            1,
+            1,
+            0
+          ],
+          "coins": [
+            3,
+            3,
+            2
+          ],
+          "value": 8,
+          "type": "少阴",
+          "yinYang": "阴",
+          "changing": false,
+          "label": "六三"
+        },
+        {
+          "position": 4,
+          "coinBits": [
+            1,
+            0,
+            1
+          ],
+          "coins": [
+            3,
+            2,
+            3
+          ],
+          "value": 8,
+          "type": "少阴",
+          "yinYang": "阴",
+          "changing": false,
+          "label": "六四"
+        },
+        {
+          "position": 5,
+          "coinBits": [
+            0,
+            1,
+            1
+          ],
+          "coins": [
+            2,
+            3,
+            3
+          ],
+          "value": 8,
+          "type": "少阴",
+          "yinYang": "阴",
+          "changing": false,
+          "label": "六五"
+        },
+        {
+          "position": 6,
+          "coinBits": [
+            1,
+            1,
+            1
+          ],
+          "coins": [
+            3,
+            3,
+            3
+          ],
+          "value": 9,
+          "type": "老阳",
+          "yinYang": "阳",
+          "changing": true,
+          "label": "上九"
+        }
+      ],
+      "before": [
+        "阳",
+        "阳",
+        "阴",
+        "阴",
+        "阴",
+        "阳"
+      ],
+      "after": [
+        "阳",
+        "阳",
+        "阴",
+        "阴",
+        "阴",
+        "阴"
+      ],
+      "changedCount": 1,
+      "changedLabels": [
+        "上九"
+      ]
+    },
+    {
+      "id": "v2",
+      "seed": "self-goal-yaoci-gen-2026-12-28-v2",
+      "sha256": "39ec629b33bc29605c1e99281864d8a77b21aacaf4fba36622ffb0489ab628a2",
+      "bits": "100110100010000111",
+      "lines": [
+        {
+          "position": 1,
+          "coinBits": [
+            1,
+            0,
+            0
+          ],
+          "coins": [
+            3,
+            2,
+            2
+          ],
+          "value": 7,
+          "type": "少阳",
+          "yinYang": "阳",
+          "changing": false,
+          "label": "初九"
+        },
+        {
+          "position": 2,
+          "coinBits": [
+            1,
+            1,
+            0
+          ],
+          "coins": [
+            3,
+            3,
+            2
+          ],
+          "value": 8,
+          "type": "少阴",
+          "yinYang": "阴",
+          "changing": false,
+          "label": "六二"
+        },
+        {
+          "position": 3,
+          "coinBits": [
+            1,
+            0,
+            0
+          ],
+          "coins": [
+            3,
+            2,
+            2
+          ],
+          "value": 7,
+          "type": "少阳",
+          "yinYang": "阳",
+          "changing": false,
+          "label": "九三"
+        },
+        {
+          "position": 4,
+          "coinBits": [
+            0,
+            1,
+            0
+          ],
+          "coins": [
+            2,
+            3,
+            2
+          ],
+          "value": 7,
+          "type": "少阳",
+          "yinYang": "阳",
+          "changing": false,
+          "label": "九四"
+        },
+        {
+          "position": 5,
+          "coinBits": [
+            0,
+            0,
+            0
+          ],
+          "coins": [
+            2,
+            2,
+            2
+          ],
+          "value": 6,
+          "type": "老阴",
+          "yinYang": "阴",
+          "changing": true,
+          "label": "六五"
+        },
+        {
+          "position": 6,
+          "coinBits": [
+            1,
+            1,
+            1
+          ],
+          "coins": [
+            3,
+            3,
+            3
+          ],
+          "value": 9,
+          "type": "老阳",
+          "yinYang": "阳",
+          "changing": true,
+          "label": "上九"
+        }
+      ],
+      "before": [
+        "阳",
+        "阴",
+        "阳",
+        "阳",
+        "阴",
+        "阳"
+      ],
+      "after": [
+        "阳",
+        "阴",
+        "阳",
+        "阳",
+        "阳",
+        "阴"
+      ],
+      "changedCount": 2,
+      "changedLabels": [
+        "六五",
+        "上九"
+      ]
+    }
+  ]
+}

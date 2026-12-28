@@ -1,0 +1,67 @@
+{
+  "schema": "daoshu.self-generated-hexagram/v1",
+  "name": "自推卦01·行势",
+  "seedRef": "v1",
+  "seed": "self-goal-yaoci-gen-2026-12-28-v1",
+  "values": [7, 7, 8, 8, 8, 9],
+  "before": ["阳", "阳", "阴", "阴", "阴", "阳"],
+  "after": ["阳", "阳", "阴", "阴", "阴", "阴"],
+  "changing": ["上九"],
+  "hexagramText": "行势：两阳起于下，三阴蓄于中，上九过盈而变。行者以渐，察者以节；不争其始，不逐其终，故无咎。",
+  "changedHexagramText": "归势：上九变阴，下二阳守，上四阴承；势归于根，动者复静。归者不追其失，守者不矜其得，故安。",
+  "lines": [
+    {
+      "position": 1,
+      "label": "初九",
+      "value": 7,
+      "type": "少阳",
+      "changing": false,
+      "text": "起念若微，见隙而作；先定其名，后及其行。无咎。"
+    },
+    {
+      "position": 2,
+      "label": "九二",
+      "value": 7,
+      "type": "少阳",
+      "changing": false,
+      "text": "两阳并进，势成于内；持中不躁，乃得其序。吉。"
+    },
+    {
+      "position": 3,
+      "label": "六三",
+      "value": 8,
+      "type": "少阴",
+      "changing": false,
+      "text": "阴蓄于中，欲进未进；越其界则滞，守其分则通。小吝。"
+    },
+    {
+      "position": 4,
+      "label": "六四",
+      "value": 8,
+      "type": "少阴",
+      "changing": false,
+      "text": "阴出四位，势将转外；舍旧从新，勿追其失。无悔。"
+    },
+    {
+      "position": 5,
+      "label": "六五",
+      "value": 8,
+      "type": "少阴",
+      "changing": false,
+      "text": "阴居中枢，众势归之；不以力取，而以节受。贞吉。"
+    },
+    {
+      "position": 6,
+      "label": "上九",
+      "value": 9,
+      "type": "老阳",
+      "changing": true,
+      "text": "阳极而变，盛极则反；退其所盈，复其所始。无咎。"
+    }
+  ],
+  "changedLine": {
+    "position": 6,
+    "label": "上六",
+    "text": "阳退为阴，势归其根；守静者安，逐盈者失。贞。"
+  }
+}

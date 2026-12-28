@@ -1,0 +1,8 @@
+{"id":"S1","claim":"同一 v1 种子可复跑出同一 18 币位与六爻值 [7,7,8,8,8,9]。","type":"reproducibility","check":"以 generate.mjs 重算 v1；bits 与 values 均与 generation-trace.json 一致","falsifier":"任一币位或爻值不同即失败。","status_hint":"pending"}
+{"id":"S2","claim":"六爻的爻位/阴阳标签与生成值一致：初九、九二、六三、六四、六五、上九。","type":"label_value_consistency","check":"7/9→九、8/6→六；六条标签与 hexagram.json 及 generation-trace.json 一致","falsifier":"任一标签与值不符即失败。","status_hint":"pending"}
+{"id":"S3","claim":"v1 恰有一条变爻（上九）；本卦与之卦只在第6位不同，变后第6位为阴（上六）。","type":"change_consistency","check":"v1.changedCount=1；before/after 只在 position 6 不同；changedLine.label=上六","falsifier":"变爻数不为1、差异不止第6位、或变后不为阴即失败。","status_hint":"pending"}
+{"id":"S4","claim":"六条自写爻辞记录都带正确的爻位标签，且每条爻辞各含至少一个行动词和一个约束词。","type":"text_contract","check":"每条记录的 label 与生成值一致；text 非空；行动词集 [作,持,守,舍,从,受,退,复,取,定] 至少1个；约束词集 [名,序,界,分,位,中,节,盈,始] 至少1个","falsifier":"任一爻辞记录缺正确标签、缺行动词或缺约束词即失败。","status_hint":"pending"}
+{"id":"S5","claim":"上九爻辞明确写出“变/反”，且另有一条变后“上六”爻辞。","type":"change_text","check":"第6爻 text 含 变 或 反；changedLine.label=上六 且 text 非空","falsifier":"第6爻未写变/反，或无变后爻辞即失败。","status_hint":"pending"}
+{"id":"S6","claim":"六条新写爻辞不是对既有对照爻辞的照抄：与萃卦/未济爻辞无完全相同的整句，最长连续重合少于10字。","type":"novelty_check","check":"归一化（去标点和空白）后，六条新爻辞与两条对照文本的所有爻辞比较：无整句相等；最长公共子串<10","falsifier":"出现整句相等或连续重合≥10字即失败。","status_hint":"pending"}
+{"id":"S7","claim":"控制种子 v2 生成的六爻向量与 v1 不同，说明结果不是固定向量。","type":"control_seed","check":"v1.values ≠ v2.values；v2 由同一算法从 v2 种子重算","falsifier":"两向量相同即失败。","status_hint":"pending"}
+{"id":"S8","claim":"自解释覆盖六个爻位，包含“两阳、三阴、上九、变、自解释”这些结构标记，并且只声明为自生成文本的内部读法。","type":"interpretation_coverage","check":"INTERPRETATION.md 含 初九、九二、六三、六四、六五、上九、两阳、三阴、变、自解释、不是《周易》原义","falsifier":"缺任一标记或把解释写成既有经典/预测即失败。","status_hint":"pending"}
