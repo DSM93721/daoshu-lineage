@@ -1,19 +1,20 @@
 # Research map
 
-这里是两条线的入口。**当前主线**是变化场假说（H-CF，未检验）：重读中国术数原典中的变化、场、算子、触发与时间。下面的 M1–M4 是**旧线**：把原典操作结构转成公开基准上的最小可证伪转译，保留为历史与对照。
+这里是研究线的入口。**当前主线**是变化场假说（H-CF，未检验）：重读中国术数原典中的变化、场、算子、触发与时间。2026-12-28 增加“模型自设目标、推爻词写断言”的文本实践；下面的 M1–M4 是**旧线**：把原典操作结构转成公开基准上的最小可证伪转译，保留为历史与对照。
 
 ## 读什么
 
-0. [`change-field/`](change-field/README.md)：当前主线——H-CF 假说、逐章重读、13 条词表、研究计划、与 SOPLoop 分开的观变（GuanBian）工具设计。**尚无支持证据。**
-1. [`sources/READING-NOTES.md`](sources/READING-NOTES.md)：只引用已下载原典的逐章阅读笔记；末尾列明“哪些不是原文能推出的”。
-2. [`TRANSFER-MAP.md`](TRANSFER-MAP.md)：六个候选机制、优先级、每个候选的失败判据，以及 M3 的最小预注册草稿。
-3. [`pilot-yongshen/`](pilot-yongshen/README.md)：把“用神/原神/忌神”转成目标锚定图检索；MuSiQue dev 测试 n=2,101，预注册失败（强 RM3 占优）。
-4. [`pilot-yongshen-zh/`](pilot-yongshen-zh/README.md)：中文 T2Retrieval；原假设的主比较因语料标题全空而不可检验，附 A/B/C 描述性对照。
-5. [`ANALYSIS-CORRECTIONS.md`](ANALYSIS-CORRECTIONS.md)：预注册后发现的 bootstrap 实现修正与中文数据缺陷，二者分开记录。
-6. [`pilot-dongyao/`](pilot-dongyao/README.md)：把“动爻”转成知识图上的选择性传播；MQuAKE-CF-3k-v2 符号 KG 上 H4 得到支持（0 不一致、重算/查表约 0.1%）。这是符号维护结果，不是 LLM/Agent 性能。
-7. [`pilot-xunkong/`](pilot-xunkong/README.md)：把“旬空”转成 StaleBench/TempLAMA 年份作用域版本缓存；K=2 挂起策略准确率 100%、重取 4.15%，H5 支持。边界：oracle 同事实键、版本级评分；date-aware 全量保留可 0 重取，TTL=10 与挂起相同。
-8. [`pilot-xunkong-tool/`](pilot-xunkong-tool/README.md)：把“旬空”续作到 FinCacheServe 合成可变财报答案缓存；H6 因漏掉未检索到的上一季度风险依赖错 33 判负；修复后 H7 在新 seeds 上 wrong=0、skip 80.36% vs 59.08%，支持；`dep_stale=5,700`（version/evidence/tool）口径不满足外部 zero-dep-stale。
-9. [`pilot-dongyao-t/`](pilot-dongyao-t/README.md)：H4 选择性传播在 MQuAKE-T 时序更新图上的复现（H8 支持；排除 1 个冲突 case；0 不一致、重算/查表约 0.1%）。与 CF-3k 同仓库，存在 10 问题/239 三元组重叠，不是完全独立域。
+0. [`self-goal-yaoci/`](self-goal-yaoci/README.md)：2026-12-28 自设目标实践——从推背图第60象的“萃”卦整理六爻辞，写断言，保留逐行证据；6 条文本支持、1 条被否证、1 条不可检验。是文本练习，不是预测。
+1. [`change-field/`](change-field/README.md)：当前主线——H-CF 假说、逐章重读、13 条词表、研究计划、与 SOPLoop 分开的观变（GuanBian）工具设计。**尚无支持证据。**
+2. [`sources/READING-NOTES.md`](sources/READING-NOTES.md)：只引用已下载原典的逐章阅读笔记；末尾列明“哪些不是原文能推出的”。
+3. [`TRANSFER-MAP.md`](TRANSFER-MAP.md)：六个候选机制、优先级、每个候选的失败判据，以及 M3 的最小预注册草稿。
+4. [`pilot-yongshen/`](pilot-yongshen/README.md)：把“用神/原神/忌神”转成目标锚定图检索；MuSiQue dev 测试 n=2,101，预注册失败（强 RM3 占优）。
+5. [`pilot-yongshen-zh/`](pilot-yongshen-zh/README.md)：中文 T2Retrieval；原假设的主比较因语料标题全空而不可检验，附 A/B/C 描述性对照。
+6. [`ANALYSIS-CORRECTIONS.md`](ANALYSIS-CORRECTIONS.md)：预注册后发现的 bootstrap 实现修正与中文数据缺陷，二者分开记录。
+7. [`pilot-dongyao/`](pilot-dongyao/README.md)：把“动爻”转成知识图上的选择性传播；MQuAKE-CF-3k-v2 符号 KG 上 H4 得到支持（0 不一致、重算/查表约 0.1%）。这是符号维护结果，不是 LLM/Agent 性能。
+8. [`pilot-xunkong/`](pilot-xunkong/README.md)：把“旬空”转成 StaleBench/TempLAMA 年份作用域版本缓存；K=2 挂起策略准确率 100%、重取 4.15%，H5 支持。边界：oracle 同事实键、版本级评分；date-aware 全量保留可 0 重取，TTL=10 与挂起相同。
+9. [`pilot-xunkong-tool/`](pilot-xunkong-tool/README.md)：把“旬空”续作到 FinCacheServe 合成可变财报答案缓存；H6 因漏掉未检索到的上一季度风险依赖错 33 判负；修复后 H7 在新 seeds 上 wrong=0、skip 80.36% vs 59.08%，支持；`dep_stale=5,700`（version/evidence/tool）口径不满足外部 zero-dep-stale。
+10. [`pilot-dongyao-t/`](pilot-dongyao-t/README.md)：H4 选择性传播在 MQuAKE-T 时序更新图上的复现（H8 支持；排除 1 个冲突 case；0 不一致、重算/查表约 0.1%）。与 CF-3k 同仓库，存在 10 问题/239 三元组重叠，不是完全独立域。
 
 ## 旧线已做的选择及代价
 
@@ -28,3 +29,4 @@
 - M2、M5、M6 的实验。M3 已有 StaleBench 符号版本缓存与 FinCacheServe 合成可变财报缓存；M4 已有 MQuAKE-CF-3k 与 MQuAKE-T 两个符号 KG 复现；真实工具结果缓存、静默过期、真实 LLM/Agent 依赖图仍未做。
 - M4 的 LLM/Agent 版本：真实依赖图抽取、工具结果缓存、长时程记忆、按需重建与真实成本；当前只有符号图操作计数。
 - **当前主线**：H-CF 尚无经验证据；下一步是关键词双标注一致性、静态 vs 变化场模型的矛盾清单、单案例场/迁移重放、独立复核。不把旧线结果当新线证据。
+- **2026-12-28 自设目标实践**：`self-goal-yaoci/` 只完成第60象/萃卦的文本对照与断言；G4（预注册 8 个新卦检验“扰动→无咎/吉/悔亡”顺序）尚未运行；不把文本结构当作预测或 H-CF 证据。

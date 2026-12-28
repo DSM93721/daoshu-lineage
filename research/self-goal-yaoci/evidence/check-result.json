@@ -1,0 +1,126 @@
+{
+  "schema": "daoshu.yaoci-check/v1",
+  "generatedAt": "2026-12-28T00:45:33.138Z",
+  "sourceFiles": [
+    "sources/tuibeitu-60.txt",
+    "sources/cui-hexagram.txt",
+    "sources/zhouyi-weiji.txt",
+    "sources/variants.json"
+  ],
+  "testable": 7,
+  "supported": 6,
+  "falsified": 1,
+  "unfalsifiableAsPosed": 1,
+  "results": [
+    {
+      "id": "A1",
+      "claim": "第六十象的谶在同一条目内并列「无始无终」与「终者自终/始者自始」。",
+      "type": "textual_presence",
+      "sources": [
+        "tuibeitu-60.txt:4-5"
+      ],
+      "check": "tuibeitu 第4至5行同时含 無始無終、終者自終、始者自始",
+      "falsifier": "若所用版本缺任一短语，或三者不在同一象内，则 A1 撤回。",
+      "reading": "这支持『不是单纯线性终结』的读法，但检查只证明短语同现。",
+      "status_hint": "pending",
+      "verdict": "SUPPORTED",
+      "detail": "tuibeitu 第4-5行同时含 無始無終、終者自終、始者自始。"
+    },
+    {
+      "id": "A2",
+      "claim": "萃卦六条爻辞每条都带「无咎」；其中三条另含乱、嗟或涕洟。",
+      "type": "corpus_count",
+      "sources": [
+        "cui-hexagram.txt:2-7"
+      ],
+      "check": "六条爻辞中，含无咎者=6；含亂|嗟|涕洟者=3",
+      "falsifier": "若爻辞少于六条、任一条无「无咎」、或扰动词所在行数不是三，则 A2 失败。",
+      "status_hint": "pending",
+      "verdict": "SUPPORTED",
+      "detail": "萃卦爻辞=6；含无咎=6；含亂/嗟/涕洟=3。"
+    },
+    {
+      "id": "A3",
+      "claim": "萃卦上六含「涕洟」与「无咎」，且不含「大吉」或「悔亡」。",
+      "type": "textual_presence",
+      "sources": [
+        "cui-hexagram.txt:7"
+      ],
+      "check": "上六含 涕洟、无咎，且不含 大吉 或 悔亡",
+      "falsifier": "若上六含大吉/悔亡，或缺涕洟或无咎，则 A3 失败。",
+      "reading": "因此可读作以涕泪收束而非以纯粹成功收束；检查只验证短语。",
+      "status_hint": "pending",
+      "verdict": "SUPPORTED",
+      "detail": "上六=上六：賫咨涕洟，无咎。"
+    },
+    {
+      "id": "A4",
+      "claim": "若「最后一象」对应《周易》的末卦，则第六十象应当标为未济，并可用未济上九直接解释末颂。",
+      "type": "naive_mapping_hypothesis",
+      "sources": [
+        "tuibeitu-60.txt:2"
+      ],
+      "check": "tuibeitu 第2行是否含 未濟",
+      "falsifier": "若第2行标为萃而未济，则 A4 被文本否证。",
+      "status_hint": "pending",
+      "verdict": "FALSIFIED",
+      "detail": "第60象第2行=第六十象 癸亥 ䷬ 坤下兌上 萃；文本实际标为萃，不是未济。"
+    },
+    {
+      "id": "A5",
+      "claim": "第六十象实际标为萃，不是未济；因此不能把未济上九直接当作第60象的同卦爻辞对读。",
+      "type": "mapping_boundary",
+      "sources": [
+        "tuibeitu-60.txt:2",
+        "zhouyi-weiji.txt:1"
+      ],
+      "check": "tuibeitu 含 萃 且不含 未濟；zhouyi-weiji 第1行含 未濟",
+      "falsifier": "若第60象标为未济，或未济不在周易末卦文本，则 A5 失败。",
+      "reading": "两文本的收尾结构仍可比较，但那是结构类比，不是同一卦的文本对读。",
+      "status_hint": "pending",
+      "verdict": "SUPPORTED",
+      "detail": "第60象标为萃；周易末卦文本首行=未濟：亨。小狐汔濟，濡其尾，无攸利。"
+    },
+    {
+      "id": "A6",
+      "claim": "未济上九同时含「无咎」与「濡其首，有孚失是」。",
+      "type": "textual_presence",
+      "sources": [
+        "zhouyi-weiji.txt:7"
+      ],
+      "check": "zhouyi-weiji 第7行含 无咎、濡其首、有孚失是",
+      "falsifier": "若上九缺这些短语，则 A6 失败。",
+      "reading": "通行本以未济为末卦；据此把它作为『收尾』对照是解释性选择，检查器只验证该行短语。",
+      "status_hint": "pending",
+      "verdict": "SUPPORTED",
+      "detail": "未济上九=上九：有孚于飲酒，无咎；濡其首，有孚失是。"
+    },
+    {
+      "id": "A7",
+      "claim": "第六十象「不自由」句在三个公开版本中分别作世道兴衰、成败兴亡、世代兴衰；「不自由」稳定，但兴亡主体与措辞不一致。",
+      "type": "variant_inventory",
+      "sources": [
+        "variants.json"
+      ],
+      "check": "版本数≥3；每个版本文本都含 不自由；至少有三个不同文本",
+      "falsifier": "若版本少于三、某版无「不自由」、或文本完全一致，则 A7 失败。",
+      "status_hint": "pending",
+      "verdict": "SUPPORTED",
+      "detail": "版本数=3；不同文本=3；均含不自由=true。"
+    },
+    {
+      "id": "A8",
+      "claim": "「万万千千说不尽」本身不能由六十象的文本计数证真或证伪；它是对语言与解释范围的主张，不是有限语料上的可数命题。",
+      "type": "meta_limit",
+      "sources": [
+        "tuibeitu-60.txt:9"
+      ],
+      "check": "not_testable_by_corpus_count",
+      "falsifier": "只有先给出「所有可说事件」的明确全集与解释映射，才可能把它变成可检验命题；本轮没有。",
+      "status_hint": "pending",
+      "verdict": "UNFALSIFIABLE_AS_POSED",
+      "detail": "「说不尽」是语言/解释范围的主张；本轮没有给出「所有可说事件」的全集与映射。"
+    }
+  ],
+  "boundary": "文本结构核对；不是历史应验、不是预测、不是 H-CF 证据。"
+}

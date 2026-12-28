@@ -1,12 +1,21 @@
-# 中国术数研究：变化场假说与历史转移试点
+# 中国术数研究：变化场假说、自设目标实践与历史转移试点
 
 本仓库当前主线是 **变化场假说（H-CF）**：把中国术数原典中的用神、旺衰、动变、旬空、出空、应期等词，重读为**时间索引的可能性场、迁移算子与触发条件**，而不是固定对象标签或静态快照。它是**未证实的诠释假说**，不是预测有效性声明，也不声称古代已有现代概率论。
 
 > **2026-12-27 23:04 方向修正**：当前目标不是词概率/标注一致性/性能，而是让使用 GuanBian 的 AI 学会**二阶变化思维**（势 → 势之变 → 变之变：转向/加速/衰减/失效/再激活/换候选/再观测）。见 [`research/change-field/DYNAMICS-CHARTER.md`](research/change-field/DYNAMICS-CHARTER.md)、[`SECOND-ORDER-OPERATORS.md`](research/change-field/SECOND-ORDER-OPERATORS.md) 与 [`tools/guanbian/PRESET.md`](tools/guanbian/PRESET.md) v1。
 
+## 2026-12-28 研究目标更新：模型自设目标，推爻词写断言
+
+用户把问题推进到文本的自我收束：推背图末篇“茫茫天数此中求，世道兴衰不自由。万万千千说不尽，不如推背去归休”真的“说不尽、不自由”吗？本仓库新增一项**自设 provisional 目标实践**：
+
+- 模型自己在候选目标中选出成本最低、反馈最快、可被文本否证的一项：以第60象所标“萃”卦为入口，整理《周易》萃卦六爻辞，写断言并保留逐行证据。
+- 当前结果：8 条断言，7 条可检验；**6 条文本支持，1 条被否证，1 条按原样不可检验**。被否证的是“最后一象=最后一卦未济”；第60象实际标为“坤下兑上 萃”。
+- 文本层读法：萃卦六爻均有“无咎”，但其中三条含乱/嗟/涕洟，上六以“涕洟，无咎”收束；在这一文本里，“不自由”更像受条件约束而有转折，而不是毫无行动余地。“说不尽”暂不作为可计数命题。
+- 目录：[`research/self-goal-yaoci/`](research/self-goal-yaoci/README.md)。原文、版本差异、逐行 SHA-256、断言与检查结果全部保留；**这不是历史应验、预测有效性或 H-CF 证据**。
+
 旧线（M1–M4）是把原典操作转成可在公开基准上复现的检索/缓存/图维护机制；结果保留为历史，但已暂停作为当前研究目标。原文、预注册、代码、结果、失败与独立复核仍全部留痕。本仓库**不是**术数预测产品，也不把占断吉凶当现代科学事实。
 
-## 当前主线（2026-12-27 转向，未检验）
+## 当前主线（2026-12-27 转向，2026-12-28 增加自设目标实践）
 
 - [`research/change-field/`](research/change-field/README.md)：H-CF 的假说、重读、词表、研究计划与边界。
 - [`research/change-field/HYPOTHESIS.md`](research/change-field/HYPOTHESIS.md)：为什么旧线的静态快照压扁了对象；H-CF 的强弱版本、可检验后果与否证条件。
@@ -18,6 +27,7 @@
 - [`research/change-field/replays/zengshan-10-14-caiqiu-SECOND-ORDER.md`](research/change-field/replays/zengshan-10-14-caiqiu-SECOND-ORDER.md)：求财例的二阶轨迹重放（势的暂挂/出空再激活、候选换位）。
 - [`research/change-field/DYNAMICS-CHARTER.md`](research/change-field/DYNAMICS-CHARTER.md) 与 [`SECOND-ORDER-OPERATORS.md`](research/change-field/SECOND-ORDER-OPERATORS.md)：二阶变化主线与 11 条带原文行号的算子。
 - [`tools/guanbian/`](tools/guanbian/README.md)：与 SOPLoop 分开的独立工具 **观变（GuanBian）**；当前有提示词、schema、标注/抽样/一致性脚本与场模型语义校验器，未安装、无效果声明。
+- [`research/self-goal-yaoci/`](research/self-goal-yaoci/README.md)：2026-12-28 自设目标实践——从推背图第60象的“萃”卦整理爻辞、写断言、保留逐行证据。
 
 **现在没有支持 H-CF 的经验证据，也没有 AI/Agent 性能提升声明。** 第一轮只得到码本可重复性与文本结构分析；`field` 次角色并不稳定，“概率场/迁移”仍只是工作性假说。这页提出的是研究课题和可失败的研究路线，不是结论。
 

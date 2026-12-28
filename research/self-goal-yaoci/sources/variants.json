@@ -1,0 +1,22 @@
+{
+  "work": "推背图 第六十象 颂",
+  "variants": [
+    {
+      "edition": "《中国预言七种》1915，维基文库校对页",
+      "text": "世道興衰不自由",
+      "url": "https://zh.wikisource.org/wiki/Page:%E4%B8%AD%E5%9C%8B%E9%A0%90%E8%A8%80%E4%B8%83%E7%A8%AE.pdf/74"
+    },
+    {
+      "edition": "识典古籍所见另一版本",
+      "text": "成敗興亡不自由",
+      "url": "https://www.shidianguji.com/mid-page/7506267149578272818"
+    },
+    {
+      "edition": "书格所述清抄彩绘本",
+      "text": "世代興衰不自由",
+      "url": "https://old.shuge.org/ebook/tui-bei-tu/zh-hans/"
+    }
+  ],
+  "invariant": "三个版本的末三字均为「不自由」；主语与兴亡/兴衰措辞不同。",
+  "evidence_status": "2026-12-28 检索结果中的页面摘录；本轮 web_fetch 对 Wikisource 返回 404，尚未对三份影印页逐字校勘。"
+}

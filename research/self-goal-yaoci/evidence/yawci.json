@@ -1,0 +1,213 @@
+{
+  "schema": "daoshu.yaoci-evidence/v1",
+  "generatedAt": "2026-12-28T00:44:13.568Z",
+  "extraction": "raw text lines; whitespace stripped only in normalized fields",
+  "files": [
+    {
+      "path": "sources/tuibeitu-60.txt",
+      "bytes": 215,
+      "sha256": "b76554ba1a2ad36c0e07942f8f4ab645905be3ed86151a6f4e94d5901993a730",
+      "lineCount": 10,
+      "lines": [
+        {
+          "n": 1,
+          "text": "推背圖 七十四",
+          "normalized": "推背圖七十四",
+          "sha256": "5a006d3ee35b242a05957b82f2f6860fd6d3f167ac806bc79eb0d799d397d64b"
+        },
+        {
+          "n": 2,
+          "text": "第六十象 癸亥 ䷬ 坤下兌上 萃",
+          "normalized": "第六十象癸亥䷬坤下兌上萃",
+          "sha256": "62c3671e63ea750eb8c75a92d5e5adb62767d157b2eb6c41a54d00b5faa3a7ed"
+        },
+        {
+          "n": 3,
+          "text": "讖曰",
+          "normalized": "讖曰",
+          "sha256": "ba175152ae0a66cef6ff1226183b3d47cc7d833415e1be1d64b32959c3e20541"
+        },
+        {
+          "n": 4,
+          "text": "一陰一陽 無始無終",
+          "normalized": "一陰一陽無始無終",
+          "sha256": "6a5b865638ee97c2a97675301860b8c8862465221851a330e7d04a44a560446d"
+        },
+        {
+          "n": 5,
+          "text": "終者自終 始者自始",
+          "normalized": "終者自終始者自始",
+          "sha256": "795615bf2a1c3183c08dda0b92c1bf5b2feeea19fa262fbfacfe5ef0addcb872"
+        },
+        {
+          "n": 6,
+          "text": "頌曰",
+          "normalized": "頌曰",
+          "sha256": "b1627575d2c153a5d57f4027cdca5d40a9bc9cc12958a7bf3ca44b8610ef19d0"
+        },
+        {
+          "n": 7,
+          "text": "茫茫天數此中求",
+          "normalized": "茫茫天數此中求",
+          "sha256": "473dd0bd5ab2051436d38845e1fa76497f8ebf45a13321d66eaa2c50d47406a6"
+        },
+        {
+          "n": 8,
+          "text": "世道興衰不自由",
+          "normalized": "世道興衰不自由",
+          "sha256": "07980e2863e359220027eeb27079cf52fa7dede6a7e2f4abe50a3fb3ce6fc1b1"
+        },
+        {
+          "n": 9,
+          "text": "萬萬千千說不盡",
+          "normalized": "萬萬千千說不盡",
+          "sha256": "6c3a34cb4625ccbfe63228f720a1ecab8ff85683098de8afe4a813abda10ea87"
+        },
+        {
+          "n": 10,
+          "text": "不如推背去歸休",
+          "normalized": "不如推背去歸休",
+          "sha256": "a5ee23fcd1b52235d4caef10c33b9556ff2ba603559dfb469c2721e0d87443ba"
+        }
+      ]
+    },
+    {
+      "path": "sources/cui-hexagram.txt",
+      "bytes": 400,
+      "sha256": "e0456498f81bf2c1aace5f23fb80306815d1e321c0c1628118a596926f7c9aa4",
+      "lineCount": 7,
+      "lines": [
+        {
+          "n": 1,
+          "text": "萃：亨。王假有廟，利見大人，亨，利貞。用大牲吉，利有攸往。",
+          "normalized": "萃：亨。王假有廟，利見大人，亨，利貞。用大牲吉，利有攸往。",
+          "sha256": "3c0f125c6ce264b4cf0fe23b6799a443b754b9288115e7f122764eae023b3a6b"
+        },
+        {
+          "n": 2,
+          "text": "初六：有孚不終，乃亂乃萃；若號，一握為笑；勿恤，往无咎。",
+          "normalized": "初六：有孚不終，乃亂乃萃；若號，一握為笑；勿恤，往无咎。",
+          "sha256": "6c5ef3fd479ea4f70e50578ce13517ae502655a142d19543d0befc61283b7347"
+        },
+        {
+          "n": 3,
+          "text": "六二：引吉，无咎；孚乃利用禴。",
+          "normalized": "六二：引吉，无咎；孚乃利用禴。",
+          "sha256": "e5fa67de97b28a9b78a968a3ede6154709018a6dc3b9db2b3083a68fc93fa4bd"
+        },
+        {
+          "n": 4,
+          "text": "六三：萃如嗟如，无攸利；往无咎，小吝。",
+          "normalized": "六三：萃如嗟如，无攸利；往无咎，小吝。",
+          "sha256": "abbccd60bbf8aa28a7a13b6e1d0fa37ff0dee98983e0aa4461411fefee9d662c"
+        },
+        {
+          "n": 5,
+          "text": "九四：大吉，无咎。",
+          "normalized": "九四：大吉，无咎。",
+          "sha256": "87045ac0e2318c3a0c28dedab3dae484f75f9c8a6585ae9b2817d17d594ab735"
+        },
+        {
+          "n": 6,
+          "text": "九五：萃有位，无咎；匪孚，元永貞，悔亡。",
+          "normalized": "九五：萃有位，无咎；匪孚，元永貞，悔亡。",
+          "sha256": "a8927502785a31197e3251aef4040b9814af1535e455d539b18ad0f9bac6de3b"
+        },
+        {
+          "n": 7,
+          "text": "上六：賫咨涕洟，无咎。",
+          "normalized": "上六：賫咨涕洟，无咎。",
+          "sha256": "ee9d78bba277a39d29a2840c74eff6883d2f97f4c2ad657ec4363ef2b7f0df37"
+        }
+      ]
+    },
+    {
+      "path": "sources/zhouyi-weiji.txt",
+      "bytes": 349,
+      "sha256": "7a1c6248a285ba0a15f7b7965a1edd1ed3ddd65e749fa989c7f6328e331a6c0e",
+      "lineCount": 7,
+      "lines": [
+        {
+          "n": 1,
+          "text": "未濟：亨。小狐汔濟，濡其尾，无攸利。",
+          "normalized": "未濟：亨。小狐汔濟，濡其尾，无攸利。",
+          "sha256": "4680da834a243013c98d24963c1c27f73a3b68889a147681c6f286feda84894a"
+        },
+        {
+          "n": 2,
+          "text": "初六：濡其尾，吝。",
+          "normalized": "初六：濡其尾，吝。",
+          "sha256": "f0886eb0159e35e2c8e1ee307bd7e11941cf5f47065694f148ace9b4c05941bf"
+        },
+        {
+          "n": 3,
+          "text": "九二：曳其輪，貞吉。",
+          "normalized": "九二：曳其輪，貞吉。",
+          "sha256": "fb8419aba868cc5d4676f98e4711ca52ccf5caa217dee030b5cddc87732d3a36"
+        },
+        {
+          "n": 4,
+          "text": "六三：未濟，征凶，利涉大川。",
+          "normalized": "六三：未濟，征凶，利涉大川。",
+          "sha256": "ed874ad9128932f6d5a21cb4927ef650064aba84bae037691ecd40fb2168abed"
+        },
+        {
+          "n": 5,
+          "text": "九四：貞吉，悔亡，震用伐鬼方，三年有賞于大國。",
+          "normalized": "九四：貞吉，悔亡，震用伐鬼方，三年有賞于大國。",
+          "sha256": "b156d0eab18f08f8fb0c815461dc9ba966dfb653924b68240538036de49db19f"
+        },
+        {
+          "n": 6,
+          "text": "六五：貞吉，无悔，君子之光，有孚，吉。",
+          "normalized": "六五：貞吉，无悔，君子之光，有孚，吉。",
+          "sha256": "6dca3a0c6043c573e3e754673665cb53d7772a19b01fe7c045fce9d587b26a10"
+        },
+        {
+          "n": 7,
+          "text": "上九：有孚于飲酒，无咎；濡其首，有孚失是。",
+          "normalized": "上九：有孚于飲酒，无咎；濡其首，有孚失是。",
+          "sha256": "cdbab3db268b3eac7b640b2c33f8f3935404bf49d3af87d0ee5ad22a8a2da765"
+        }
+      ]
+    }
+  ],
+  "cuiLineStatements": [
+    {
+      "line": 2,
+      "label": "初六",
+      "text": "初六：有孚不終，乃亂乃萃；若號，一握為笑；勿恤，往无咎。",
+      "sha256": "6c5ef3fd479ea4f70e50578ce13517ae502655a142d19543d0befc61283b7347"
+    },
+    {
+      "line": 3,
+      "label": "六二",
+      "text": "六二：引吉，无咎；孚乃利用禴。",
+      "sha256": "e5fa67de97b28a9b78a968a3ede6154709018a6dc3b9db2b3083a68fc93fa4bd"
+    },
+    {
+      "line": 4,
+      "label": "六三",
+      "text": "六三：萃如嗟如，无攸利；往无咎，小吝。",
+      "sha256": "abbccd60bbf8aa28a7a13b6e1d0fa37ff0dee98983e0aa4461411fefee9d662c"
+    },
+    {
+      "line": 5,
+      "label": "九四",
+      "text": "九四：大吉，无咎。",
+      "sha256": "87045ac0e2318c3a0c28dedab3dae484f75f9c8a6585ae9b2817d17d594ab735"
+    },
+    {
+      "line": 6,
+      "label": "九五",
+      "text": "九五：萃有位，无咎；匪孚，元永貞，悔亡。",
+      "sha256": "a8927502785a31197e3251aef4040b9814af1535e455d539b18ad0f9bac6de3b"
+    },
+    {
+      "line": 7,
+      "label": "上六",
+      "text": "上六：賫咨涕洟，无咎。",
+      "sha256": "ee9d78bba277a39d29a2840c74eff6883d2f97f4c2ad657ec4363ef2b7f0df37"
+    }
+  ]
+}
