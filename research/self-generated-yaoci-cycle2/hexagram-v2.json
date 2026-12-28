@@ -1,0 +1,74 @@
+{
+  "schema": "daoshu.self-generated-hexagram/v1",
+  "name": "自推卦02·交势",
+  "seedRef": "v2",
+  "seed": "self-goal-yaoci-gen-2026-12-28-v2",
+  "values": [7, 8, 7, 7, 6, 9],
+  "before": ["阳", "阴", "阳", "阳", "阴", "阳"],
+  "after": ["阳", "阴", "阳", "阳", "阳", "阴"],
+  "changing": ["六五", "上九"],
+  "hexagramText": "交势：四阳二阴，交于六位；五、上二爻变，刚柔相易。刚者不暴，柔者不滞；各守其位，故无咎。",
+  "changedHexagramText": "易势：五阳一阴，刚长柔退；上九变阴，六五变阳。变者不争，守者不滥，故安。",
+  "lines": [
+    {
+      "position": 1,
+      "label": "初九",
+      "value": 7,
+      "type": "少阳",
+      "changing": false,
+      "text": "起念若微，先定其名；不急于成，乃得其根。无咎。"
+    },
+    {
+      "position": 2,
+      "label": "六二",
+      "value": 8,
+      "type": "少阴",
+      "changing": false,
+      "text": "柔居内位，承刚而不争；守中以俟，时至则行。吉。"
+    },
+    {
+      "position": 3,
+      "label": "九三",
+      "value": 7,
+      "type": "少阳",
+      "changing": false,
+      "text": "刚过其中，进则易躁；退而自省，乃免于悔。小吝。"
+    },
+    {
+      "position": 4,
+      "label": "九四",
+      "value": 7,
+      "type": "少阳",
+      "changing": false,
+      "text": "刚出外位，势将交接；择其所从，勿逐其多。无悔。"
+    },
+    {
+      "position": 5,
+      "label": "六五",
+      "value": 6,
+      "type": "老阴",
+      "changing": true,
+      "text": "柔居尊位，众刚环之；以虚受人，乃得其和。贞吉。"
+    },
+    {
+      "position": 6,
+      "label": "上九",
+      "value": 9,
+      "type": "老阳",
+      "changing": true,
+      "text": "刚极而变，盈不可久；反其所始，归于柔顺。无咎。"
+    }
+  ],
+  "changedLines": [
+    {
+      "position": 5,
+      "label": "六五",
+      "text": "柔变为刚，位中而正；不以力胜，而以时行。吉。"
+    },
+    {
+      "position": 6,
+      "label": "上九",
+      "text": "刚退为柔，势反其本；守静者安，逐盈者失。贞。"
+    }
+  ]
+}

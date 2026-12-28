@@ -1,0 +1,42 @@
+{
+  "reader": "blind-reader (fresh subagent, no access to keys; only blind-v1.md/blind-v2.md)",
+  "raw_answer": {
+    "v1": {
+      "A": "六四",
+      "B": "初九",
+      "C": "上九",
+      "D": "六三",
+      "E": "九二",
+      "F": "六五",
+      "changing": ["六四", "上九"]
+    },
+    "v2": {
+      "A": "六五",
+      "B": "六二",
+      "C": "上九",
+      "D": "初九",
+      "E": "九四",
+      "F": "九三",
+      "changing": ["九四", "上九"]
+    }
+  },
+  "scored": {
+    "v1": {
+      "labels_correct": 6,
+      "labels_total": 6,
+      "changing_expected": ["上九"],
+      "changing_predicted": ["六四", "上九"],
+      "changing_exact": false
+    },
+    "v2": {
+      "labels_correct": 6,
+      "labels_total": 6,
+      "changing_expected": ["六五", "上九"],
+      "changing_predicted": ["九四", "上九"],
+      "changing_exact": false
+    }
+  },
+  "preregistered_gate": "每套至少5/6标签且变爻集合完全正确",
+  "verdict": "FAIL",
+  "note": "两套标签均6/6；变爻集合均不正确。v1多认六四；v2把六五误认成九四。按预注册不改文本、不重跑同一次盲读。"
+}
