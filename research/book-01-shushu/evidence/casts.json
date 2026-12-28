@@ -1,0 +1,642 @@
+{
+  "schema": "daoshu.book-01-shushu-casts/v1",
+  "generatedAt": "2026-12-28T01:28:16.504Z",
+  "book": "自推术数本",
+  "volume": "BOOK-01 样卷",
+  "casting": "SHA-256(seed) first 18 bytes, LSB; three bits per line; coin 2/3; values 6/7/8/9; 6/9 change",
+  "cases": [
+    {
+      "id": "B01-01",
+      "title": "关门与窄门",
+      "question": "旧局已成形，众人却开始各自试探新路。此刻应把门关紧、先稳旧局，还是只开一条窄门，让新路在可控范围内试行？",
+      "seed": "book-01-shushu-2026-12-28-b01-01",
+      "sha256": "a59ce2cf5059c44f0c91596b5b0f48d9ec72c438e9b5674e7d6ec71c2f07622d",
+      "bits": "100101010111110100",
+      "bytes": [
+        165,
+        156,
+        226,
+        207,
+        80,
+        89,
+        196,
+        79,
+        12,
+        145,
+        89,
+        107,
+        91,
+        15,
+        72,
+        217,
+        236,
+        114
+      ],
+      "values": [
+        7,
+        8,
+        7,
+        9,
+        8,
+        7
+      ],
+      "labels": [
+        "初九",
+        "六二",
+        "九三",
+        "九四",
+        "六五",
+        "上九"
+      ],
+      "before": [
+        "阳",
+        "阴",
+        "阳",
+        "阳",
+        "阴",
+        "阳"
+      ],
+      "after": [
+        "阳",
+        "阴",
+        "阳",
+        "阴",
+        "阴",
+        "阳"
+      ],
+      "afterLabels": [
+        "初九",
+        "六二",
+        "九三",
+        "六四",
+        "六五",
+        "上九"
+      ],
+      "changing": [
+        "九四"
+      ],
+      "changingAfterLabels": [
+        "六四"
+      ],
+      "changingCount": 1,
+      "counts": {
+        "beforeYang": 4,
+        "beforeYin": 2,
+        "afterYang": 3,
+        "afterYin": 3
+      },
+      "lines": [
+        {
+          "position": 1,
+          "coinBits": [
+            1,
+            0,
+            0
+          ],
+          "coins": [
+            3,
+            2,
+            2
+          ],
+          "value": 7,
+          "type": "少阳",
+          "yinYang": "阳",
+          "changing": false,
+          "label": "初九",
+          "changedYinYang": "阳",
+          "afterLabel": "初九",
+          "changeDirection": null
+        },
+        {
+          "position": 2,
+          "coinBits": [
+            1,
+            0,
+            1
+          ],
+          "coins": [
+            3,
+            2,
+            3
+          ],
+          "value": 8,
+          "type": "少阴",
+          "yinYang": "阴",
+          "changing": false,
+          "label": "六二",
+          "changedYinYang": "阴",
+          "afterLabel": "六二",
+          "changeDirection": null
+        },
+        {
+          "position": 3,
+          "coinBits": [
+            0,
+            1,
+            0
+          ],
+          "coins": [
+            2,
+            3,
+            2
+          ],
+          "value": 7,
+          "type": "少阳",
+          "yinYang": "阳",
+          "changing": false,
+          "label": "九三",
+          "changedYinYang": "阳",
+          "afterLabel": "九三",
+          "changeDirection": null
+        },
+        {
+          "position": 4,
+          "coinBits": [
+            1,
+            1,
+            1
+          ],
+          "coins": [
+            3,
+            3,
+            3
+          ],
+          "value": 9,
+          "type": "老阳",
+          "yinYang": "阳",
+          "changing": true,
+          "label": "九四",
+          "changedYinYang": "阴",
+          "afterLabel": "六四",
+          "changeDirection": "由阳变阴"
+        },
+        {
+          "position": 5,
+          "coinBits": [
+            1,
+            1,
+            0
+          ],
+          "coins": [
+            3,
+            3,
+            2
+          ],
+          "value": 8,
+          "type": "少阴",
+          "yinYang": "阴",
+          "changing": false,
+          "label": "六五",
+          "changedYinYang": "阴",
+          "afterLabel": "六五",
+          "changeDirection": null
+        },
+        {
+          "position": 6,
+          "coinBits": [
+            1,
+            0,
+            0
+          ],
+          "coins": [
+            3,
+            2,
+            2
+          ],
+          "value": 7,
+          "type": "少阳",
+          "yinYang": "阳",
+          "changing": false,
+          "label": "上九",
+          "changedYinYang": "阳",
+          "afterLabel": "上九",
+          "changeDirection": null
+        }
+      ]
+    },
+    {
+      "id": "B01-02",
+      "title": "选边与换轴",
+      "question": "两位骨干各执一策，彼此都能自证其是。主持者应当选边站，还是先改写议事之轴，让两策变成可比较、可试行的方案？",
+      "seed": "book-01-shushu-2026-12-28-b01-02",
+      "sha256": "4a98f8115101b1fc2668d15727b094746ad49ab5a3c837f226d78098a882f61d",
+      "bits": "000111100011100000",
+      "bytes": [
+        74,
+        152,
+        248,
+        17,
+        81,
+        1,
+        177,
+        252,
+        38,
+        104,
+        209,
+        87,
+        39,
+        176,
+        148,
+        116,
+        106,
+        212
+      ],
+      "values": [
+        6,
+        9,
+        7,
+        8,
+        7,
+        6
+      ],
+      "labels": [
+        "初六",
+        "九二",
+        "九三",
+        "六四",
+        "九五",
+        "上六"
+      ],
+      "before": [
+        "阴",
+        "阳",
+        "阳",
+        "阴",
+        "阳",
+        "阴"
+      ],
+      "after": [
+        "阳",
+        "阴",
+        "阳",
+        "阴",
+        "阳",
+        "阳"
+      ],
+      "afterLabels": [
+        "初九",
+        "六二",
+        "九三",
+        "六四",
+        "九五",
+        "上九"
+      ],
+      "changing": [
+        "初六",
+        "九二",
+        "上六"
+      ],
+      "changingAfterLabels": [
+        "初九",
+        "六二",
+        "上九"
+      ],
+      "changingCount": 3,
+      "counts": {
+        "beforeYang": 3,
+        "beforeYin": 3,
+        "afterYang": 4,
+        "afterYin": 2
+      },
+      "lines": [
+        {
+          "position": 1,
+          "coinBits": [
+            0,
+            0,
+            0
+          ],
+          "coins": [
+            2,
+            2,
+            2
+          ],
+          "value": 6,
+          "type": "老阴",
+          "yinYang": "阴",
+          "changing": true,
+          "label": "初六",
+          "changedYinYang": "阳",
+          "afterLabel": "初九",
+          "changeDirection": "由阴变阳"
+        },
+        {
+          "position": 2,
+          "coinBits": [
+            1,
+            1,
+            1
+          ],
+          "coins": [
+            3,
+            3,
+            3
+          ],
+          "value": 9,
+          "type": "老阳",
+          "yinYang": "阳",
+          "changing": true,
+          "label": "九二",
+          "changedYinYang": "阴",
+          "afterLabel": "六二",
+          "changeDirection": "由阳变阴"
+        },
+        {
+          "position": 3,
+          "coinBits": [
+            1,
+            0,
+            0
+          ],
+          "coins": [
+            3,
+            2,
+            2
+          ],
+          "value": 7,
+          "type": "少阳",
+          "yinYang": "阳",
+          "changing": false,
+          "label": "九三",
+          "changedYinYang": "阳",
+          "afterLabel": "九三",
+          "changeDirection": null
+        },
+        {
+          "position": 4,
+          "coinBits": [
+            0,
+            1,
+            1
+          ],
+          "coins": [
+            2,
+            3,
+            3
+          ],
+          "value": 8,
+          "type": "少阴",
+          "yinYang": "阴",
+          "changing": false,
+          "label": "六四",
+          "changedYinYang": "阴",
+          "afterLabel": "六四",
+          "changeDirection": null
+        },
+        {
+          "position": 5,
+          "coinBits": [
+            1,
+            0,
+            0
+          ],
+          "coins": [
+            3,
+            2,
+            2
+          ],
+          "value": 7,
+          "type": "少阳",
+          "yinYang": "阳",
+          "changing": false,
+          "label": "九五",
+          "changedYinYang": "阳",
+          "afterLabel": "九五",
+          "changeDirection": null
+        },
+        {
+          "position": 6,
+          "coinBits": [
+            0,
+            0,
+            0
+          ],
+          "coins": [
+            2,
+            2,
+            2
+          ],
+          "value": 6,
+          "type": "老阴",
+          "yinYang": "阴",
+          "changing": true,
+          "label": "上六",
+          "changedYinYang": "阳",
+          "afterLabel": "上九",
+          "changeDirection": "由阴变阳"
+        }
+      ]
+    },
+    {
+      "id": "B01-03",
+      "title": "松界与补界",
+      "question": "外部风向由冷转暖，旧日设下的限制开始松动。应当趁势扩张，还是先补界、再逐步放开？",
+      "seed": "book-01-shushu-2026-12-28-b01-03",
+      "sha256": "224c42b1fb9da2d9133b7fda4ca3fc03bd1e49c2b973e8f151ebc53302fd0821",
+      "bits": "000111011110010110",
+      "bytes": [
+        34,
+        76,
+        66,
+        177,
+        251,
+        157,
+        162,
+        217,
+        19,
+        59,
+        127,
+        218,
+        76,
+        163,
+        252,
+        3,
+        189,
+        30
+      ],
+      "values": [
+        6,
+        9,
+        8,
+        8,
+        7,
+        8
+      ],
+      "labels": [
+        "初六",
+        "九二",
+        "六三",
+        "六四",
+        "九五",
+        "上六"
+      ],
+      "before": [
+        "阴",
+        "阳",
+        "阴",
+        "阴",
+        "阳",
+        "阴"
+      ],
+      "after": [
+        "阳",
+        "阴",
+        "阴",
+        "阴",
+        "阳",
+        "阴"
+      ],
+      "afterLabels": [
+        "初九",
+        "六二",
+        "六三",
+        "六四",
+        "九五",
+        "上六"
+      ],
+      "changing": [
+        "初六",
+        "九二"
+      ],
+      "changingAfterLabels": [
+        "初九",
+        "六二"
+      ],
+      "changingCount": 2,
+      "counts": {
+        "beforeYang": 2,
+        "beforeYin": 4,
+        "afterYang": 2,
+        "afterYin": 4
+      },
+      "lines": [
+        {
+          "position": 1,
+          "coinBits": [
+            0,
+            0,
+            0
+          ],
+          "coins": [
+            2,
+            2,
+            2
+          ],
+          "value": 6,
+          "type": "老阴",
+          "yinYang": "阴",
+          "changing": true,
+          "label": "初六",
+          "changedYinYang": "阳",
+          "afterLabel": "初九",
+          "changeDirection": "由阴变阳"
+        },
+        {
+          "position": 2,
+          "coinBits": [
+            1,
+            1,
+            1
+          ],
+          "coins": [
+            3,
+            3,
+            3
+          ],
+          "value": 9,
+          "type": "老阳",
+          "yinYang": "阳",
+          "changing": true,
+          "label": "九二",
+          "changedYinYang": "阴",
+          "afterLabel": "六二",
+          "changeDirection": "由阳变阴"
+        },
+        {
+          "position": 3,
+          "coinBits": [
+            0,
+            1,
+            1
+          ],
+          "coins": [
+            2,
+            3,
+            3
+          ],
+          "value": 8,
+          "type": "少阴",
+          "yinYang": "阴",
+          "changing": false,
+          "label": "六三",
+          "changedYinYang": "阴",
+          "afterLabel": "六三",
+          "changeDirection": null
+        },
+        {
+          "position": 4,
+          "coinBits": [
+            1,
+            1,
+            0
+          ],
+          "coins": [
+            3,
+            3,
+            2
+          ],
+          "value": 8,
+          "type": "少阴",
+          "yinYang": "阴",
+          "changing": false,
+          "label": "六四",
+          "changedYinYang": "阴",
+          "afterLabel": "六四",
+          "changeDirection": null
+        },
+        {
+          "position": 5,
+          "coinBits": [
+            0,
+            1,
+            0
+          ],
+          "coins": [
+            2,
+            3,
+            2
+          ],
+          "value": 7,
+          "type": "少阳",
+          "yinYang": "阳",
+          "changing": false,
+          "label": "九五",
+          "changedYinYang": "阳",
+          "afterLabel": "九五",
+          "changeDirection": null
+        },
+        {
+          "position": 6,
+          "coinBits": [
+            1,
+            1,
+            0
+          ],
+          "coins": [
+            3,
+            3,
+            2
+          ],
+          "value": 8,
+          "type": "少阴",
+          "yinYang": "阴",
+          "changing": false,
+          "label": "上六",
+          "changedYinYang": "阴",
+          "afterLabel": "上六",
+          "changeDirection": null
+        }
+      ]
+    }
+  ]
+}

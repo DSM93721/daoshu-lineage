@@ -1,0 +1,26 @@
+{
+  "schema": "daoshu.book-01-shushu-cases/v1",
+  "book": "自推术数本",
+  "volume": "BOOK-01 样卷",
+  "casting": "SHA-256(seed) first 18 bytes, LSB; three bits per line; coin 2/3; values 6/7/8/9; 6/9 change",
+  "cases": [
+    {
+      "id": "B01-01",
+      "title": "关门与窄门",
+      "question": "旧局已成形，众人却开始各自试探新路。此刻应把门关紧、先稳旧局，还是只开一条窄门，让新路在可控范围内试行？",
+      "seed": "book-01-shushu-2026-12-28-b01-01"
+    },
+    {
+      "id": "B01-02",
+      "title": "选边与换轴",
+      "question": "两位骨干各执一策，彼此都能自证其是。主持者应当选边站，还是先改写议事之轴，让两策变成可比较、可试行的方案？",
+      "seed": "book-01-shushu-2026-12-28-b01-02"
+    },
+    {
+      "id": "B01-03",
+      "title": "松界与补界",
+      "question": "外部风向由冷转暖，旧日设下的限制开始松动。应当趁势扩张，还是先补界、再逐步放开？",
+      "seed": "book-01-shushu-2026-12-28-b01-03"
+    }
+  ]
+}

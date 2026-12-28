@@ -1,27 +1,30 @@
 cff-version: 1.2.0
 message: "If you use this repository, cite it as below."
-title: "中国术数研究：变化场假说、自设目标实践与历史转移试点"
+title: "中国道法自由研究：自推术数本 BOOK-01 样卷与历史研究"
 type: software
 authors:
   - family-names: "DSM93721"
 repository-code: "https://github.com/DSM93721/daoshu-lineage"
 url: "https://github.com/DSM93721/daoshu-lineage"
 license: MIT
-version: 1.3.0
+version: 1.4.0
 date-released: 2026-12-28
 abstract: >-
-  Current line: an unverified change-field hypothesis (H-CF) re-reading
-  Chinese Shushu vocabulary as time-indexed possibility fields, transition
-  operators, triggers and timing, plus a 2026-12-28 self-set-goal practice:
-  first organizing the Cui hexagram line statements, then generating new
-  six-line patterns from fixed seeds and writing line texts, interpretations
-  and falsifiable assertions; Cycle-02's blind readback leaked polarity via a
-  nine/six candidate set and failed to recover changing lines; Cycle-03 added
-  explicit position/polarity/change markers, removed the candidate label set,
-  and a fresh reader recovered all six positions/polarities and the changing
-  set; all-text overlap is disclosed (max 4 Han characters with v1/v2).
-  That PASS is structural legibility for one reader, not interpretation
-  consensus, prediction, Zhouyi original meaning, or H-CF evidence.
+  Current goal (2026-12-28): write a self-authored divination book,
+  "自推术数本" BOOK-01. A fixed house method (FA.md) defines casting, six
+  positions, yin/yang/change, action and boundary terms, reading order and
+  a five-field verdict. Three preregistered open cases were cast from fixed
+  seeds; for each, three fresh subagents independently read the structure in
+  round 1 (image, judgment, counter-reading), then responded to each other
+  in round 2; the editor authored the hexagram and line texts, changed-line
+  texts, interpretation and affirmative house judgments, keeping the
+  strongest dissent and its switch conditions. This is a three-case sample
+  with 18 saved role responses, not a completed 64-hexagram book. Earlier
+  work includes self-generated line texts, two blind-readback rounds, an
+  unverified change-field hypothesis (H-CF), and preregistered retrieval,
+  cache and symbolic-maintenance pilots. The book's affirmative verdicts
+  are house-authored conclusions, not predictive validity, Zhouyi original
+  meaning, external truth, or H-CF evidence.
   Historical line: preregistered retrieval, cache and symbolic-maintenance
   pilots, including negative and synthetic results. No predictive validity
   and no AI/Agent performance gain are claimed.
