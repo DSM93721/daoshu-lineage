@@ -7,17 +7,21 @@ authors:
 repository-code: "https://github.com/DSM93721/daoshu-lineage"
 url: "https://github.com/DSM93721/daoshu-lineage"
 license: MIT
-version: 1.2.0
+version: 1.3.0
 date-released: 2026-12-28
 abstract: >-
   Current line: an unverified change-field hypothesis (H-CF) re-reading
   Chinese Shushu vocabulary as time-indexed possibility fields, transition
   operators, triggers and timing, plus a 2026-12-28 self-set-goal practice:
-  first organizing the Cui hexagram line statements, then generating a new
-  six-line pattern from a fixed seed and writing new line texts, an
-  interpretation and falsifiable assertions; a second self-generated case
-  added a blind readback whose polarity-revealing candidate set yielded 6/6
-  label correspondence but failed to recover changing lines; the leak and
-  phrase-reuse limits are recorded in AMENDMENT-01. Historical line: preregistered retrieval, cache and
-  symbolic-maintenance pilots, including negative and synthetic results. No
-  predictive validity and no AI/Agent performance gain are claimed.
+  first organizing the Cui hexagram line statements, then generating new
+  six-line patterns from fixed seeds and writing line texts, interpretations
+  and falsifiable assertions; Cycle-02's blind readback leaked polarity via a
+  nine/six candidate set and failed to recover changing lines; Cycle-03 added
+  explicit position/polarity/change markers, removed the candidate label set,
+  and a fresh reader recovered all six positions/polarities and the changing
+  set; all-text overlap is disclosed (max 4 Han characters with v1/v2).
+  That PASS is structural legibility for one reader, not interpretation
+  consensus, prediction, Zhouyi original meaning, or H-CF evidence.
+  Historical line: preregistered retrieval, cache and symbolic-maintenance
+  pilots, including negative and synthetic results. No predictive validity
+  and no AI/Agent performance gain are claimed.

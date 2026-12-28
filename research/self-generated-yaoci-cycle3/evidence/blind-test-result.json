@@ -1,0 +1,188 @@
+{
+  "schema": "daoshu.self-generated-yaoci-cycle3-blind-result/v1",
+  "generatedAt": "2026-12-28T01:22:34.964Z",
+  "reader": {
+    "id": "blind-reader-cycle3",
+    "type": "fresh subagent",
+    "runs": 1,
+    "input": "BLIND-INPUT.md",
+    "input_sha256": "bfa0753baaaef89d062d7b181e44c39d3ff741a38e1662ff45988d5aba9fa0cd",
+    "access_enforcement": "prompt requested inline-only use and no tools; no hard isolation or independent access log"
+  },
+  "preregistered_gate": "canonical label correct >= 5/6 and changing-letter set exactly equal",
+  "raw_answer": {
+    "A": {
+      "position": "五",
+      "yinYang": "阳",
+      "changing": "否"
+    },
+    "B": {
+      "position": "初",
+      "yinYang": "阴",
+      "changing": "否"
+    },
+    "C": {
+      "position": "四",
+      "yinYang": "阴",
+      "changing": "是"
+    },
+    "D": {
+      "position": "三",
+      "yinYang": "阳",
+      "changing": "是"
+    },
+    "E": {
+      "position": "二",
+      "yinYang": "阴",
+      "changing": "否"
+    },
+    "F": {
+      "position": "上",
+      "yinYang": "阴",
+      "changing": "是"
+    },
+    "changing_letters": [
+      "C",
+      "D",
+      "F"
+    ]
+  },
+  "scored": {
+    "total": 6,
+    "positionCorrect": 6,
+    "yinYangCorrect": 6,
+    "labelCorrect": 6,
+    "gateLabelMin": 5,
+    "changingExact": true,
+    "predictedChangingLetters": [
+      "C",
+      "D",
+      "F"
+    ],
+    "invalidChangingTokens": [],
+    "expectedChangingLetters": [
+      "C",
+      "D",
+      "F"
+    ],
+    "perLetter": [
+      {
+        "letter": "A",
+        "expected": {
+          "position": "五",
+          "yinYang": "阳",
+          "changing": false,
+          "label": "九五"
+        },
+        "predicted": {
+          "position": "五",
+          "yinYang": "阳",
+          "changing": false,
+          "label": "九五"
+        },
+        "positionCorrect": true,
+        "yinYangCorrect": true,
+        "labelCorrect": true,
+        "changingCorrect": true
+      },
+      {
+        "letter": "B",
+        "expected": {
+          "position": "初",
+          "yinYang": "阴",
+          "changing": false,
+          "label": "初六"
+        },
+        "predicted": {
+          "position": "初",
+          "yinYang": "阴",
+          "changing": false,
+          "label": "初六"
+        },
+        "positionCorrect": true,
+        "yinYangCorrect": true,
+        "labelCorrect": true,
+        "changingCorrect": true
+      },
+      {
+        "letter": "C",
+        "expected": {
+          "position": "四",
+          "yinYang": "阴",
+          "changing": true,
+          "label": "六四"
+        },
+        "predicted": {
+          "position": "四",
+          "yinYang": "阴",
+          "changing": true,
+          "label": "六四"
+        },
+        "positionCorrect": true,
+        "yinYangCorrect": true,
+        "labelCorrect": true,
+        "changingCorrect": true
+      },
+      {
+        "letter": "D",
+        "expected": {
+          "position": "三",
+          "yinYang": "阳",
+          "changing": true,
+          "label": "九三"
+        },
+        "predicted": {
+          "position": "三",
+          "yinYang": "阳",
+          "changing": true,
+          "label": "九三"
+        },
+        "positionCorrect": true,
+        "yinYangCorrect": true,
+        "labelCorrect": true,
+        "changingCorrect": true
+      },
+      {
+        "letter": "E",
+        "expected": {
+          "position": "二",
+          "yinYang": "阴",
+          "changing": false,
+          "label": "六二"
+        },
+        "predicted": {
+          "position": "二",
+          "yinYang": "阴",
+          "changing": false,
+          "label": "六二"
+        },
+        "positionCorrect": true,
+        "yinYangCorrect": true,
+        "labelCorrect": true,
+        "changingCorrect": true
+      },
+      {
+        "letter": "F",
+        "expected": {
+          "position": "上",
+          "yinYang": "阴",
+          "changing": true,
+          "label": "上六"
+        },
+        "predicted": {
+          "position": "上",
+          "yinYang": "阴",
+          "changing": true,
+          "label": "上六"
+        },
+        "positionCorrect": true,
+        "yinYangCorrect": true,
+        "labelCorrect": true,
+        "changingCorrect": true
+      }
+    ],
+    "verdict": "PASS"
+  },
+  "verdict": "PASS",
+  "note": "单读者一次运行；只测显式结构恢复，不测解释共识、预测或历史应验；未重试、未改文本。"
+}

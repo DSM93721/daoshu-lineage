@@ -1,0 +1,86 @@
+{
+  "schema": "daoshu.self-generated-hexagram/v1",
+  "name": "自推卦03·转枢",
+  "changedName": "定衡",
+  "seedRef": "v3",
+  "seed": "self-goal-yaoci-gen-2026-12-28-v3",
+  "values": [8, 8, 9, 6, 7, 6],
+  "before": ["阴", "阴", "阳", "阴", "阳", "阴"],
+  "after": ["阴", "阴", "阴", "阳", "阳", "阳"],
+  "changing": ["九三", "六四", "上六"],
+  "hexagramText": "转枢：两阳四阴，阳居三位、五位；三位、四位、上位将变。下柔承上，中阳择时；各守其界，故转而不乱。",
+  "changedHexagramText": "定衡：三阴三阳，下三爻皆阴，上三爻皆阳；九三变六三，六四变九四，上六变上九。变者归其序，守者定其分；不偏于一，故能行远。",
+  "lines": [
+    {
+      "position": 1,
+      "label": "初六",
+      "value": 8,
+      "type": "少阴",
+      "changing": false,
+      "text": "初位之阴爻：微泉在下，蓄势而不进；先立其界，后择其时。不变，守此分则安。"
+    },
+    {
+      "position": 2,
+      "label": "六二",
+      "value": 8,
+      "type": "少阴",
+      "changing": false,
+      "text": "二位之阴爻：柔砂承岸，回合而止；不争其先，各守其度。不变，中节乃宁。"
+    },
+    {
+      "position": 3,
+      "label": "九三",
+      "value": 9,
+      "type": "老阳",
+      "changing": true,
+      "text": "三位之阳爻：孤灯将变，光敛而内照；先定其限，勿越其界。守中待时，免于过亢。"
+    },
+    {
+      "position": 4,
+      "label": "六四",
+      "value": 6,
+      "type": "老阴",
+      "changing": true,
+      "text": "四位之阴爻：寒潮将变，让岸而归海；不恋其名，不拒其行。承上以度，择时而出。"
+    },
+    {
+      "position": 5,
+      "label": "九五",
+      "value": 7,
+      "type": "少阳",
+      "changing": false,
+      "text": "五位之阳爻：高台不变，列柱而有定；执中为度，分事为界。观其节，止其盈，故能久。"
+    },
+    {
+      "position": 6,
+      "label": "上六",
+      "value": 6,
+      "type": "老阴",
+      "changing": true,
+      "text": "上位之阴爻：暮潮将变，收声而入浦；不逐其名，不滞其限。归时守节，退以为进。"
+    }
+  ],
+  "changedLines": [
+    {
+      "position": 3,
+      "sourceLabel": "九三",
+      "label": "六三",
+      "direction": "由阳变阴",
+      "text": "六三（由阳变阴）：灯敛其芒，退守内限；不矜其明，乃得其序。"
+    },
+    {
+      "position": 4,
+      "sourceLabel": "六四",
+      "label": "九四",
+      "direction": "由阴变阳",
+      "text": "九四（由阴变阳）：潮离其岸，择时而进；不越其度，乃得其行。"
+    },
+    {
+      "position": 6,
+      "sourceLabel": "上六",
+      "label": "上九",
+      "direction": "由阴变阳",
+      "text": "上九（由阴变阳）：声归其浦，收网而登岸；知止于我，不极于名。"
+    }
+  ]
+}
