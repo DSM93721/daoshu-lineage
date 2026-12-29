@@ -16,6 +16,10 @@
 
 8/8 机械检查与 58/58 全测试通过，并由独立 fresh verifier 复核，详见 [VERIFICATION.md](research/book-01-shushu/VERIFICATION.md)。机械检查覆盖本门自定的编辑、结构与治理要求。
 
+## 专题文章：道教与道家典籍中的生命形态
+
+[《道教与道家典籍中的生命形态：十类、五轴与“物”的边界》](research/life-forms/ARTICLE.md)（2026-12-30）是一篇独立的文献专题文章。文章按先秦道家、汉代黄老—礼学、早期道教、上清灵宝、唐宋类书与内丹/仪式文献分层，整理出十类生命形态与五条描述轴，并附原文引证与阅读清单。它是典籍内部的观念史研究，不作现代生物学、预测或历史应验解释；与当前 BOOK-01 主线并行，不替代 BOOK-01。
+
 ## 前期研究
 
 变化场假说（H-CF）是前期的工作方向：把用神、旺衰、动变、旬空、出空、应期等原典术语重读为时间索引的可能性场、迁移算子与触发条件。该假说尚未证实。第一轮双标注覆盖 60 个关键词用法，主角色 60/60、κ=1.000（同源模型）；13 项空/旺/动表面矛盾中，9 项最低需要时间索引状态模型 M2。假说、重读、词表与二阶算子见 [change-field](research/change-field/README.md)；独立工具[观变（GuanBian）](tools/guanbian/README.md)提供提示词、schema、标注与场模型语义校验。
@@ -26,6 +30,7 @@
 ## 目录与验证
 
 - [research/book-01-shushu/](research/book-01-shushu/README.md)：当前主线，含法卷、三案、18 份 panels、正文、总断、预注册与独立复核。
+- [research/life-forms/](research/life-forms/README.md)：专题文章，道教与道家典籍中的生命形态；五轴、十类、尸解与版本边界。
 - [research/change-field/](research/change-field/README.md)：H-CF 假说、原典重读、词表、二阶算子与求财例重放。
 - `research/self-goal-yaoci/`、`research/self-generated-yaoci/`、`research/self-generated-yaoci-cycle2/`、`research/self-generated-yaoci-cycle3/`：自设目标、自生成爻辞与盲读。
 - `research/pilot-yongshen/`、`research/pilot-yongshen-zh/`、`research/pilot-xunkong/`、`research/pilot-xunkong-tool/`、`research/pilot-dongyao/`、`research/pilot-dongyao-t/`：检索、缓存与符号知识图试点。
@@ -44,6 +49,7 @@ npm run verify  # 从 per-question 证据复算两个检索试点结果，应输
 ## 阅读路径
 
 - 主线入口：[BOOK-01 README](research/book-01-shushu/README.md)
+- 专题文章：[道教与道家典籍中的生命形态](research/life-forms/ARTICLE.md)
 - 正文与总断：[BOOK.md](research/book-01-shushu/BOOK.md)、[CONCLUSION.md](research/book-01-shushu/CONCLUSION.md)
 - 法卷与证据：[FA.md](research/book-01-shushu/FA.md)、[VERIFICATION.md](research/book-01-shushu/VERIFICATION.md)
 - 总览：[research/README.md](research/README.md)、[research/VERIFICATION.md](research/VERIFICATION.md)、[LAB.md](LAB.md)
